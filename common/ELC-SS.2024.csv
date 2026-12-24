@@ -1,0 +1,8 @@
+# ELC-SS Social Science Elective
+ANT-[1-5][0-9]{2}.*
+PSC-[1-5][0-9]{2}.*
+PSY-[1-5][0-9]{2}.*
+SOC-[1-5][0-9]{2}.*
+BUS-2221,Microeconomics
+BUS-2222,Macroeconomics
+XXX-NONE

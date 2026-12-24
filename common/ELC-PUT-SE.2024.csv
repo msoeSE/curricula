@@ -1,0 +1,30 @@
+# ELC-PUT Program Elective (Upper Technical)
+BME-[3-5].*
+CYB-[3-5].*
+CPE-[3-5].*
+CSC-[3-5].*
+ELE-[3-5].*
+SWE-[3-5].*
+-CSC-5120,Software Development for Machine Learning
+-BME-4901
+-BME-4902
+-CSC-3970
+-CYB-4911
+-CPE-4901
+-CPE-4902
+-CSC-4901
+-CSC-4902
+-SWE-4901
+-SWE-4902
+-ELE-3900
+-ELE-4901
+-ELE-4902
+UXD-3030,Data Visualization
+UXD-3050,Search Engine Optimization
+BE-[3-5].*
+CS-[3-5].*
+EE-[3-5].*
+SE-[3-5].*
+common/zero
+common/one
+common/two

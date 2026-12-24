@@ -1,0 +1,19 @@
+# ELC-MS Math/Science Elective
+# TODO
+MTH-[2-5][0-9]{2}.*
+BIO-[1-5][0-9]{2}.*
+CHM-[1-5][0-9]{2}.*
+-CHM-1050
+-CHM-1055
+-CHM-1250
+PHY-[2-5][0-9]{2}.*
+SCI-[2-5][0-9]{2}.*
+XXX-NONE
+BI-[1-5].*
+CH-[2-4].*
+PH-[2-4].*
+SC-[3-4].*
+common/ELC-MATH
+common/zero
+common/one
+common/two

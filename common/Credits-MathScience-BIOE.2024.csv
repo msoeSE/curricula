@@ -1,0 +1,26 @@
+# 33 Math/Science
+MA-.*
+MTH-.*
+BI-.*
+BIO-.*
+CH-.*
+CHM-.*
+PH-.*
+PHY-.*
+SC-.*
+SCI-.*
+ELC-MS
+ELC-Sci
+-MTH-1030,Quantitative Reasoning for Health Care Professionals
+-MTH-1050,Finite Mathematics
+-MTH-1080,Precalculus Mathematics
+-MTH-1840,Computer Applications in Actuarial Science
+-MTH-2410,Statistics for Actuarial Science
+-MTH-2430,Statistical Methods for Health Care
+-MTH-2450,Business Statistics and Analytics
+-MTH-2610,Probability for Actuarial Science
+-MTH-2620,Probability for Actuarial Science II
+-CHM-1050,Chemistry for Life Sciences I
+-CHM-1250,Chemistry for Life Sciences II
+PL-MS
+PLC-MS

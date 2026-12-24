@@ -1,0 +1,5 @@
+# 121 Total
+[A-Z][A-Z]-.*
+[A-Z][A-Z][A-Z]-.*
+-GE-.*
+-IT-ALY

@@ -1,0 +1,22 @@
+# ELC-PLT Program Elective (Lower Technical)
+BME-2.*
+CYB-2.*
+CPE-2.*
+CSC-2.*
+ELE-2.*
+SWE-2.*
+-CSC-2210
+-CSC-2212
+-SWE-2511
+-SWE-2512
+-SWE-2710
+-SWE-2712
+common/ELC-PUT-SE
+BE-2.*
+CS-2.*
+EE-2.*
+SE-2.*
+BE-[3-5].*
+CS-[3-5].*
+EE-[3-5].*
+SE-[3-5].*

@@ -1,0 +1,4 @@
+# ELC-BUS Business Elective
+# All >=2000 business courses
+BUS-[2-5].*
+BA-[2-5].*
