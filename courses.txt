@@ -149,6 +149,7 @@ BUS	2411	Building Inclusive Teams	3	0	3	N	( ( COM-1001 & sophomore standing ) & 
 BUS	2445	Global Business	3	0	3	N			( BA-1227 )
 BUS	2450	Business Operations	3	0	3	N			-
 BUS	2510	Principles of Financial Accounting	2	2	3	N			( BA-2510 | BA-2501 )
+BUS	2511	Principles of Financial Accounting	3	0	3	N			( BUS-2510 )
 BUS	2530	Introduction to Finance	3	0	3	N	( BUS-2510 | BA-2510 )		( BA-2550 | BA-2505 )
 BUS	2660	Marketing	3	0	3	N			( BA-2661 )
 BUS	2710	Database Management	3	0	3	N			( BA-2710 )
@@ -161,6 +162,7 @@ BUS	3420	Innovation and Entrepreneurship	3	0	3	N	( sophomore standing )		( BA-34
 BUS	3445	Leadership Communication	3	0	3	N	( sophomore standing )		( BA-3447 )
 BUS	3555	Business Ethics	3	0	3	N			
 BUS	3560	Managerial Cost Accounting	2	2	3	N	( BUS-2510 | BA-2501 )		( BA-3580 )
+BUS	3561	Managerial Cost Accounting	3	0	3	N	( BUS-2511 | BUS-2510 | BA-2501 )		( BA-3580 )
 BUS	3580	Intermediate Accounting I	2	2	3	N	( ( BUS-3560 | BA-2550 ) & ( BUS-2530 | BA-2530 ) )		( BA-3591 )
 BUS	3585	Intermediate Accounting II	2	2	3	N	( BUS-2530 | BA-2503 )		( BA-3595 )
 BUS	3593	Intermediate Finance and Portfolio Theory	3	0	3	N	( BUS-2530 | ( BA-2503 | BA-2530 ) )		( BA-3593 )
@@ -931,6 +933,7 @@ UXD	3035	Managing Design Projects	3	0	3	N	( COM-2001 )
 UXD	3040	Agile Project Management	3	0	3	N	( junior standing )		( UX-3031 )
 UXD	3045	Conversational AI Design	3	0	3	N	( COM-2001 & UXD-1001 )		
 UXD	3050	Search Engine Optimization	3	0	3	N	( ( COM-2001 | GS-1002 | GS-1020H | GS-1002E ) & ( UXD-1001 | UX-1400 | UX-1400H ) & sophomore standing )		( UX-3045 )
+UXD	3055	Defending Design Decisions	3	0	3	N	( COM-1001 & COM-2001 & COM-3001 & junior standing )		
 UXD	3060	Professional Portfolio	3	0	3	N	( ( UXD-1001 | UX-1400 | UX-1400H ) & junior standing )		( UX-4410 )
 UXD	3065	Human-Centered AI	3	0	3	N	( ( UXD-2055 | CSC-2623 ) & DSAC student or instructor permission )		
 UXD	3980	Topics in User Experience			Variable	Y	( instructor consent )		-
