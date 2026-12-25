@@ -1,0 +1,115 @@
+# The incoming credit table: the credit MSOE grants for AP, CLEP and IB exams.
+# Transfer credit is not here: it comes from TES. Kept by hand; atMSOE's
+# docs/incoming-credit.md describes every column and how to change it.
+# Its scripts/check-curricula.sh checks an edit, as it checks the curricula.
+source	group	exam	min_score	award	grants	credits	majors	note	confirm
+AP	AP Capstone	Capstone Diploma		No credit					
+AP	AP Capstone	Research		No credit					
+AP	AP Capstone	Seminar		No credit					
+AP	AP Arts	2-D Art and Design		No credit					
+AP	AP Arts	3-D Art and Design		No credit					
+AP	AP Arts	Drawing		No credit					
+AP	AP Arts	Art History	4	AHT 2001	AHT 2001				
+AP	AP Arts	Music Theory		No credit					
+AP	AP English	English, Language & Composition	4	COM 1001	COM 1001				
+AP	AP English	English, Literature & Composition	4	LIT 2010	LIT 2010				
+AP	AP History and Social Science	African American Studies	4	History Elective: Exhibit Curiosity	HUM 0106	3			
+AP	AP History and Social Science	Comparative Government & Politics	4	PSC 2010	PSC 2010				
+AP	AP History and Social Science	European History	4	HST 2021	HST 2021				
+AP	AP History and Social Science	Human Geography		No credit					
+AP	AP History and Social Science	Microeconomics	4	BUS 2221	BUS 2221				
+AP	AP History and Social Science	Macroeconomics	4	BUS 2222	BUS 2222				
+AP	AP History and Social Science	Psychology	4	PSY 1001	PSY 1001			Also listed under AP Sciences.	
+AP	AP History and Social Science	US Government & Politics	4	PSC 2011	PSC 2011				
+AP	AP History and Social Science	US History	4	HST 1014	HST 1014				
+AP	AP History and Social Science	World History	4	History Elective: Exhibit Curiosity	HUM 0106	3			
+AP	AP Math and Computer Science	Computer Science A	4	CSC 1010	CSC 1010				
+AP	AP Math and Computer Science	Computer Science Principles	4	CSC 1001	CSC 1001				
+AP	AP Math and Computer Science	Calculus AB	4	MTH 1110	MTH 1110			Score of 3 will be considered as a factor in math placement.	
+AP	AP Math and Computer Science	Calculus BC	4	MTH 1110 and MTH 1120	MTH 1110 & MTH 1120				
+AP	AP Math and Computer Science	Calculus AB sub-grade of 4 or 5 on Calculus BC exam	4	MTH 1110	MTH 1110			Score of 3 will be considered as a factor in math placement.	
+AP	AP Math and Computer Science	Cybersecurity	4	CYB 1980	CYB 1980				
+AP	AP Math and Computer Science	Networking	4	CYB 1980	CYB 1980				
+AP	AP Math and Computer Science	Precalculus		No credit				Scores of 3 to 5 will be considered as a factor in math placement.	
+AP	AP Math and Computer Science	Statistics	4	MTH 1410	MTH 1410				
+AP	AP Sciences	Biology	4	BIO 1110	BIO 1110				
+AP	AP Sciences	Chemistry	4	CHM 1010 or CHM 1050	CHM 1010 | CHM 1050			Score of 5: CHM 1010 with opportunity to test out of CHM 1020.	
+AP	AP Sciences	Environmental Science	4	Science Elective	SC IEL1				
+AP	AP Sciences	Physics 1: Algebra Based		No credit					
+AP	AP Sciences	Physics 2: Algebra Based		No credit					
+AP	AP Sciences	Physics C: Electricity & Magnetism	4	PHY 1120	PHY 1120				
+AP	AP Sciences	Physics C: Mechanics	4	PHY 1110	PHY 1110				
+AP	AP World Languages and Culture	Chinese Language and Culture	4	Human Language 2: Embrace Diversity	HUM 0104	3			
+AP	AP World Languages and Culture	French Language and Culture	4	Human Language 2: Embrace Diversity	HUM 0104	3			
+AP	AP World Languages and Culture	German Language and Culture	4	GER 2001	GER 2001				
+AP	AP World Languages and Culture	Italian Language and Culture	4	Human Language 2: Embrace Diversity	HUM 0104	3			
+AP	AP World Languages and Culture	Japanese Language and Culture	4	Human Language 2: Embrace Diversity	HUM 0104	3			
+AP	AP World Languages and Culture	Latin		No credit					
+AP	AP World Languages and Culture	Spanish Language and Culture	4	SPN 2001	SPN 2001				
+AP	AP World Languages and Culture	Spanish Literature and Culture	4	SPN 4980	SPN 4980	3			
+CLEP	Business courses	Financial Accounting	60	Finance Elective	registrar	3			
+CLEP	Business courses	Information Systems	60	Technology Elective (for Business students only)	registrar	3	ACCT,BBA,FIN,MGMT,MRKT,OPSYS	Only for Business students.	
+CLEP	Business courses	Introductory Business Law	60	BUS 2330	BUS 2330				
+CLEP	Business courses	Principles of Management	60	BUS 2100	BUS 2100				
+CLEP	Business courses	Principles of Marketing	60	BUS 2660	BUS 2660				
+CLEP	Composition and literature courses	American Literature	60	LIT 1020	LIT 1020				
+CLEP	Composition and literature courses	Analyzing and Interpreting Literature	60	LIT 2010	LIT 2010				
+CLEP	Composition and literature courses	College Composition	60	COM 1001	COM 1001				
+CLEP	Composition and literature courses	College Composition Modular		None					
+CLEP	Composition and literature courses	English Literature		None					
+CLEP	Composition and literature courses	Humanities	60	Humanities Elective: Exhibit Curiosity	HUM 0106	3			
+CLEP	History and social sciences courses	American Government	60	PSC 2011	PSC 2011				
+CLEP	History and social sciences courses	History of the US I: Early Colonization to 1877	60	HST 1013	HST 1013				
+CLEP	History and social sciences courses	History of the US II: 1865 to Present	60	HST 1014	HST 1014				
+CLEP	History and social sciences courses	Human Growth and Development	60	PSY 3003	PSY 3003				
+CLEP	History and social sciences courses	Introduction to Educational Psychology		None					
+CLEP	History and social sciences courses	Introductory Psychology	60	PSY 1001	PSY 1001				
+CLEP	History and social sciences courses	Introductory Sociology	60	SOC 1001	SOC 1001				
+CLEP	History and social sciences courses	Principles of Macroeconomics	60	BUS 2222	BUS 2222				
+CLEP	History and social sciences courses	Principles of Microeconomics	60	BUS 2221	BUS 2221				
+CLEP	History and social sciences courses	Social Sciences and History	60	Social Science Elective: Exhibit Curiosity	SSC 0106	3			
+CLEP	History and social sciences courses	Western Civilization I: Ancient Near East to 1648	60	History Elective: Exhibit Curiosity	HUM 0106	3			
+CLEP	History and social sciences courses	Western Civilization II: 1648 to the Present	60	History Elective: Exhibit Curiosity	HUM 0106	3			
+CLEP	Science and mathematics courses	Biology	60	BIO 1110	BIO 1110				
+CLEP	Science and mathematics courses	Calculus	60	MTH 1110	MTH 1110				
+CLEP	Science and mathematics courses	Chemistry	60	CHM 1010	CHM 1010				
+CLEP	Science and mathematics courses	College Algebra		None					
+CLEP	Science and mathematics courses	College Mathematics		None					
+CLEP	Science and mathematics courses	Natural Sciences		None					
+CLEP	Science and mathematics courses	Precalculus		None					
+CLEP	World language courses	French Language: Levels 1 and 2	60	Human Language 1 and 2: Embrace Diversity	HUM 0104 & HUM 0104	3			
+CLEP	World language courses	German Language: Levels 1 and 2	60	GER 1001 and GER 2001	GER 1001 & GER 2001				
+CLEP	World language courses	Spanish Language: Levels 1 and 2	60	SPN 1001 and SPN 2001	SPN 1001 & SPN 2001				
+CLEP	World language courses	Spanish with Writing: Levels 1 and 2	60	SPN 1001 and SPN 2001	SPN 1001 & SPN 2001				
+IB		Biology HL	5	BIO 1110	BIO 1110				
+IB		Business Management HL	5	BUS 2100 and Business Elective	BUS 2100 & BUS _EL1	3			
+IB		Chemistry HL	5	CHM 1010 or CHM 1050	CHM 1010 | CHM 1050			Opportunity to test out of CHM 1020 only if score is 6 or higher.	
+IB		Classical Languages	5	Humanities Elective: Exhibit Curiosity	HUM 0106	3			
+IB		Computer Science HL	6	May do Credit by Examination for CSC 1010					
+IB		Dance		None					
+IB		Design Technology HL		None					
+IB		Digital Society HL	5	SOC 4001	SOC 4001			This course can only be used to fulfil a free elective or UX major or minor requirement. It does not fulfil a general education requirement.	
+IB		Economics HL	5	BUS 2221 and BUS 2222	BUS 2221 & BUS 2222				
+IB		Environmental Systems and Societies		None					
+IB		Film	5	TCM 3010	TCM 3010				
+IB		Geography	5	Social Sciences Elective: Exhibit Curiosity	SSC 0106	3			
+IB		Global Politics HL	5	PSC 2010	PSC 2010				
+IB		History: Americas HL	5	HST 1014	HST 1014				
+IB		History: Europe HL	5	HST 2021	HST 2021				
+IB		Language A: English: Language and Literature HL	5	COM 1001	COM 1001				
+IB		Language A: English-Literature HL	5	LIT 2010	LIT 2010				
+IB		Language B: English HL	5	COM 1001	COM 1001				
+IB		Language B: German HL	5	GER 1001	GER 1001				
+IB		Language B: Spanish HL	5	SPN 1001	SPN 1001				
+IB		Literature and Performance		None					
+IB		Mathematics: Analysis and Approaches HL	5	MTH 1110	MTH 1110				
+IB		Math Applications and Interpretations		None					
+IB		Music		None					
+IB		Philosophy HL	5	PHL 3201	PHL 3201				
+IB		Physics HL		None					
+IB		Psychology HL	5	Psychology Elective: Exhibit Curiosity	SSC 0106	3			
+IB		Social and Cultural Anthropology HL	5	ANT 1001	ANT 1001				
+IB		Sports, Exercise and Health Science		None					
+IB		Theater		None					
+IB		Visual Arts		None					
+IB		World Religions		None					
