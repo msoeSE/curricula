@@ -1,0 +1,39 @@
+# The curricular mapping: the curriculum (track folder) a student's program
+# fields select. Columns are tab-separated and named after the history
+# export's fields; atMSOE's docs/formats/curriculum-json.md documents them.
+#
+# A blank field matches anything; a populated field must equal the student's
+# value, after trimming, case included. The most specific matching row wins:
+# the one with the most populated fields, and on a tie the earlier row. With
+# no matching row the curriculum is the major itself, so a major whose track
+# folder has its name (CS, SE, ME, BBA, ...) needs no row.
+#
+# The *ML rows are the early-entry pathways into the M.S. in Machine Learning:
+# they need both earlyentry EE and gr_major MSML. Early entry into any other
+# graduate program has no track of its own and stays on the undergraduate
+# curriculum.
+major_1	concentration_1	earlyentry	gr_major	curriculum
+AE	BMS			BMS
+AE	BSS			BSS
+AE	BEPS			BEPS
+BE	BE_AI			BE_AI
+BE		EE	MSML	BEML
+BSCVE	CONM			CONM
+BSCVE	EWRE			EWRE
+BSCVE	STRE			STRE
+BSCVE	MUN			MUNI
+BSCVE	TRNSP			TRNSP
+CBE				BIOE
+CE		EE	MSML	CEML
+CS		EE	MSML	CSML
+CVE				BSCVE
+EE	EEPT			EE
+EE	EEPC			EEX
+EE	EEPD			EEA
+EE	EEPA			EEMT
+EE	EEPB			EETM
+EE		EE	MSML	EEML
+MIS				OPSYS
+NUACC				NU
+SE		EE	MSML	SEML
+UXCD				UX
