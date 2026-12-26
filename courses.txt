@@ -315,8 +315,8 @@ CON	4901	Preconstruction Capstone	2	4	4	N	( CON-3001 & CON-3022 & CON-3061 & cum
 CON	4902	Construction Management Capstone	2	2	4	N	( CON-3012 & CON-4051 & cumulative and major GPA greater than or equal to 2.00 )		-
 CON	4980	Topics in Construction Management			Variable	Y	( instructor and department chair consent )		-
 CON	4999	Construction Management Independent Study			Variable	Y	( instructor and department chair consent )		-
-CPE	1000	C Programming for Computer Engineers	3	2	4	N			
-CPE	1100	C++ Data Structures for Computer Engineers	3	2	4	N	( CPE-1000 | CPE-1140 | CSC-2212 | ELE-1601 )		
+CPE	1000	C Programming for Computer Engineers	3	2	4	N			( CPE-1040 )
+CPE	1100	C++ Data Structures for Computer Engineers	3	2	4	N	( CPE-1000 | CPE-1140 | CSC-2212 | ELE-1601 )		( CPE-1140 )
 CPE	1500	Digital Logic	3	2	4	N			-
 CPE	1510	Computer Architecture and Assembly Language	3	2	4	N	( CPE-1500 )		-
 CPE	1550	Bridge Digital Logic Using VHDL	1	0	1	N	( program director consent )		
@@ -367,7 +367,7 @@ CSC	4243	Compiler Construction	3	0	3	N	( CSC-2212 | CSC-2210 | CPE-2600 | CPE-26
 CSC	4341	Competitive Programming	2	2	3	N	( CSC-1120 | CSC-1020 )		
 CSC	4601	Theory of Machine Learning	2	2	3	N	( CSC-2621 & MTH-2130 & MTH-2340 )		( CSC-5601 )
 CSC	4603	Applied Deep Learning	2	2	3	N	( CSC-3601 & ( MTH-2810 | ( MTH-2340 & MTH-2130 ) ) )		
-CSC	4611	Introduction to Deep Learning	2	2	3	N	( ( CSC-3601 & MTH-2810 ) | CSC-4601 )		( CSC-5611 )
+CSC	4611	Introduction to Deep Learning	2	2	3	N	( ( CSC-3601 & ( MTH-2810 | ( MTH-2340 & MTH-2130 ) ) ) | CSC-4601 )		( CSC-5611 )
 CSC	4631	Artificial Intelligence	2	2	3	N	( CSC-2611 )		-
 CSC	4641	Natural Language Processing	3	0	3	N	( CSC-3310 )		
 CSC	4661	Reinforcement Learning	2	2	3	N	( CSC-2621 & MTH-2480 & MTH-2340 & instructor consent )		
