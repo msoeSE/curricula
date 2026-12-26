@@ -1,0 +1,14 @@
+# The conditional substitutes: a course that meets a requirement of one
+# curriculum only when the student has another course too. Columns are
+# tab-separated; atMSOE's docs/formats/curricula-tree.md documents them.
+#
+# From catalog year first_year on, a student of the curriculum who also has the
+# course in "needs" may meet the required course in "requirement" with the one
+# in "substitute". The course it needs still counts elsewhere.
+#
+# Software Engineering, 2026-27 catalog, note 4: "Students who complete both
+# CSC 1001 and MTH 1080 are not required to take this course", UXD 1001.
+curriculum	first_year	requirement	substitute	needs
+SE	2027	UXD-1001	CSC-1001	MTH-1080
+SEY	2027	UXD-1001	CSC-1001	MTH-1080
+SEZ	2027	UXD-1001	CSC-1001	MTH-1080
