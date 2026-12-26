@@ -455,8 +455,8 @@ EGR	1001	Exploring Engineering	2	2	3	N
 EGR	6110	PDEs and Numerical Methods	3	0	3	N			
 ELE	1000	Introduction to Electrical Engineering	2	2	3	N			-
 ELE	1601	Introduction to Programming for EEs	3	0	3	N			-
-ELE	2001	Electric Circuits I: Theory and Applications	3	2	4	N	( high school physics )	( MTH-1110 )	-
-ELE	2011	Electric Circuits II: Theory and Applications	4	0	4	N	( ELE-2001 & MTH-1120 )	( MTH-2140 )	-
+ELE	2001	Electric Circuits I: Theory and Applications	3	2	4	N	( high school physics )	( MTH-1110 )	( ELE-2021 )
+ELE	2011	Electric Circuits II: Theory and Applications	4	0	4	N	( ELE-2001 & MTH-1120 )	( MTH-2140 )	( ELE-2022 )
 ELE	2022	Bridge Electric Circuits	3	2	4	N	( ELE-2021 ) 	( MTH-2140 )	
 ELE	2051	Circuit Theory for Mechanical Engineering	3	0	3	N	( High school physics )	( MTH-1110 )	-
 ELE	2610	Embedded Systems	3	2	4	N	( ELE-2001 & ( ELE-1601 | ELE-2801 ) )		-
