@@ -1,5 +1,6 @@
 # program	catalog year	link to the year's catalog page
 # In December 2026, the links of 2027 and 2028 that still went to an older year's catalog were made blank: those years are not checked yet.
+# In December 2026, the links of 2025 and 2026 that went to an older year's catalog were set to their own year's page. The slots were not compared with it.
 ACCT	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1709
 ACCT	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2065
 ACCT	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2143
@@ -103,7 +104,7 @@ CS	2027
 CS	2028	
 CSCE	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1680
 CSCE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2045
-CSCE	2026	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2045
+CSCE	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2123
 # Not settled: the next line still has the slots of 2026, and is to be compared with the 2026-2027 catalog.
 CSCE	2027	
 # Changes are expected for the next line, and are not approved yet (December 2026).
@@ -274,82 +275,82 @@ M_BA	2025	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2311
 M_BA	2026	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2311
 M_BA	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2311
 M_BAI	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1851
-M_BAI	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1851
-M_BAI	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1851
+M_BAI	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2079
+M_BAI	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2157
 M_BAI	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2241
 M_BE	2024	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2255
 M_BE	2025	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2255
 M_BE	2026	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2255
 M_BE	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2255
 M_CE	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1854
-M_CE	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1854
-M_CE	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1854
+M_CE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2082
+M_CE	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2160
 M_CE	2027	
 M_CHM	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1843
-M_CHM	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1843
-M_CHM	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1843
+M_CHM	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2071
+M_CHM	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2149
 M_CHM	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2233
 M_CYB	2024	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2170
 M_CYB	2025	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2170
 M_CYB	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2170
 M_CYB	2027	
 M_DS	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1853
-M_DS	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1853
-M_DS	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1853
+M_DS	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2081
+M_DS	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2159
 M_DS	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2243
 M_EE	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1857
-M_EE	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1857
-M_EE	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1857
+M_EE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2085
+M_EE	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2163
 M_EE	2027	
 M_ENT	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1852
-M_ENT	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1852
-M_ENT	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1852
+M_ENT	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2080
+M_ENT	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2158
 M_ENT	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2242
 M_FI	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1831
-M_FI	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1831
-M_FI	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1831
+M_FI	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2059
+M_FI	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2137
 M_FI	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2221
 M_GER	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1848
-M_GER	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1848
-M_GER	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1848
+M_GER	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2076
+M_GER	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2154
 M_GER	2027	
 M_MGT	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1835
-M_MGT	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1835
-M_MGT	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1835
+M_MGT	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2063
+M_MGT	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2141
 M_MGT	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2225
 M_MKT	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1832
-M_MKT	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1832
-M_MKT	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1832
+M_MKT	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2060
+M_MKT	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2138
 M_MKT	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2222
 M_MTH	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1849
-M_MTH	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1849
-M_MTH	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1849
+M_MTH	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2077
+M_MTH	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2155
 M_MTH	2027	
 M_PHY	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1844
-M_PHY	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1844
-M_PHY	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1844
+M_PHY	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2072
+M_PHY	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2150
 M_PHY	2027	
 M_PSY	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1830
-M_PSY	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1830
-M_PSY	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1830
+M_PSY	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2058
+M_PSY	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2136
 M_PSY	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2220
 M_SCM	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1834
-M_SCM	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1834
-M_SCM	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1834
+M_SCM	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2062
+M_SCM	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2140
 M_SCM	2027	
 M_SE	2024	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2313
 M_SE	2025	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2313
 M_SE	2026	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2313
 M_SE	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2313
 M_TC	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1828
-M_TC	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1828
-M_TC	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1828
+M_TC	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2056
+M_TC	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2134
 M_TC	2027	
 M_TS	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1833
-M_TS	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1833
-M_TS	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1833
+M_TS	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2061
+M_TS	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2139
 M_TS	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2312
 M_UX	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1829
-M_UX	2025	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1829
-M_UX	2026	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1829
+M_UX	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2057
+M_UX	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2135
 M_UX	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2219
