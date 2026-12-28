@@ -29,8 +29,8 @@ AHT	3980	Topics in Art History			Variable	Y	( instructor consent )
 AHT	3999	Art History Independent Study			Variable	Y	( instructor and department chair consent )		
 AHT	4980	Topics in Art History			Variable	Y	( instructor consent )		
 AHT	4999	Art History Independent Study			Variable	Y	( instructor and department chair consent )		
-AIR	1011	United States Air Force Heritage and Values I	1	0	1	N		( students pursuing an Air Force commission must also be concurrently enrolled in AIR-1051 )	-
-AIR	1012	United States Air Force Heritage and Values II	1	0	1	N	( AIR-1011 & department chair consent )	( students pursuing an Air Force commission must also be concurrently enrolled in AIR-1051 )	-
+AIR	1011	Department of the Air Force Professionalism	1	0	1	N		( students pursuing an Air Force commission must also be concurrently enrolled in AIR-1051 )	-
+AIR	1012	Department of the Air Force Competition and Security	1	0	1	N	( AIR-1011 & department chair consent )	( students pursuing an Air Force commission must also be concurrently enrolled in AIR-1051 )	-
 AIR	1051	Leadership Laboratory	0	4	0	N			-
 AIR	2021	Team and Leadership Fundamentals I	1	0	1	N		( Students pursuing an Air Force commission must also be concurrently enrolled in AIR-1051 )	-
 AIR	2022	Team and Leadership Fundamentals II	1	0	1	N	( AIR-2021 & department chair consent )	( Students pursuing an Air Force commission must also be concurrently enrolled in AIR-1051 )	-
@@ -66,7 +66,7 @@ ARE	3821	Architectural History	3	0	3	N			-
 ARE	3980	Topics in Architectural Engineering			Variable	Y	( instructor and department chair consent )		-
 ARE	4422	Design of Building Control Systems	3	0	3	N	( ARE-3121 | ARE-3451 )		
 ARE	4451	Design of Mechanical Systems II	3	0	3	N	( ARE-3451 )		
-ARE	4871	Commissioning	3	0	3	N	( ARE-4161 | ARE-4451 )		
+ARE	4871	Commissioning	3	0	3	N	( ARE-3451 | ARE-3161 )		
 ARE	4880	Renewable Energy Systems for Buildings	3	0	3	N	( ARE-3101 | ARE-3401 )		
 ARE	4901	Architectural Design	2	4	4	N	( ARE-3101 & ARE-3401 & CAE-3501 & CON-3001 )		-
 ARE	4902	Architectural Engineering Capstone	2	2	4	N	( ARE-3101 & ARE-3401 & CAE-3501 & CON-3001 & ( ( ARE-3161 & ( ARE-3121 | ARE-3151 ) ) | ( ARE-3451 & ( ARE-3441 | ARE-3461 ) ) | ( CAE-3512 & CAE-3521 & CAE-3561 ) ) )	( Concurrent enrollment in -or prior completion of- the "specialty elective" as required in the current Architectural Engineering curriculum )	-
@@ -131,7 +131,7 @@ BME	4710	Biomedical Instrumentation II	2	3	3	N	( BME-3710 & ELE-3300 )		-
 BME	4801	Clinical Engineering Internship	0	8	3	Y	( junior standing & BME program director and department chair consent )		-
 BME	4802	Biomedical Engineering Research Internship	0	8	3	Y	( junior standing & BME program director and department chair consent )		-
 BME	4901	Biomedical Engineering Senior Design I	1	2	3	N	( completion of all junior-level BME, ELE, and BIO courses, or course plan approved by program director to complete degree requirements by the following fall semester )		( CPE-4901 | CSC-4901 | CYB-4901 | ELE-4901 | SWE-4901 )
-BME	4902	Biomedical Engineering Senior Design II	1	2	3	N	( MTH-2480 & BME-4901 )		( CPE-4902 | CSC-4902 | CYB-4902 | ELE-4902 | SWE-4902 )
+BME	4902	Biomedical Engineering Senior Design II	1	2	3	N	( BME-4901 )		( CPE-4902 | CSC-4902 | CYB-4902 | ELE-4902 | SWE-4902 )
 BME	4910	Lasers: Medical Applications	3	0	3	N	( PHY-1120 & junior standing )		-
 BME	4920	THL Container Project	2	2	3	N	( junior standing )		
 BME	4980	Topics in Biomedical Engineering			Variable	Y	( instructor consent )		-
@@ -164,7 +164,7 @@ BUS	3555	Business Ethics	3	0	3	N
 BUS	3560	Managerial Cost Accounting	2	2	3	N	( BUS-2510 )		-
 BUS	3561	Managerial Cost Accounting	3	0	3	N	( BUS-2511 | BUS-2510 )		-
 BUS	3580	Intermediate Accounting I	2	2	3	N	( BUS-3560 & BUS-2530 )		-
-BUS	3585	Intermediate Accounting II	2	2	3	N	( BUS-2530 )		-
+BUS	3585	Intermediate Accounting II	2	2	3	N	( BUS-3580 )		-
 BUS	3593	Intermediate Finance and Portfolio Theory	3	0	3	N	( BUS-2530 )		-
 BUS	3600	Advanced Financial Analysis	3	0	3	N	( BUS-2530 & BUS-3593 )		-
 BUS	3650	Branding and Brand Management	3	0	3	N	( BUS-2660 )		-
@@ -204,7 +204,7 @@ BUS	4950	German Colloquium	0	0	3	N	( only for THL German Exchange Students in th
 BUS	4980	Topics in Business			Variable	Y	( sophomore standing )		-
 BUS	4993	International Student Internship Experience	1	0	1	N			
 BUS	4999	Business Independent Study			Variable	Y	( instructor and department chair consent )		-
-CAE	1000	Introduction to Engineering and the Built Enviornment	1	0	1	N			
+CAE	1000	Exploring Engineering and the Built Environment	1	0	1	N			
 CAE	1001	Professional Growth I	0	0	0	N			-
 CAE	1811	Introduction to the Built Environment	2	2	3	N			-
 CAE	1873	Construction Materials	2	2	3	N			
@@ -220,12 +220,12 @@ CAE	3501	Principles of Structural Engineering	3	0	3	N	( CAE-2512 )		-
 CAE	3512	Analysis of Structures	3	0	3	N	( CAE-3501 )		
 CAE	3521	Design of Reinforced Concrete Structures	3	0	3	N	( CAE-3501 )		-
 CAE	3561	Design of Steel Structures	3	0	3	N	( CAE-3501 )		-
-CAE	3861	Specifications and the Project Manual	1	2	2	N	( ( CAE-1811 & CAE-1871 ) & sophomore standing )		-
+CAE	3861	Specifications and the Project Manual	1	2	2	N	( CAE-1811 )		-
 CAE	3891	Introduction to Disaster Relief and Global Sustainable Development	3	0	3	N	( sophomore standing )		-
 CAE	3980	Topics in Civil and Architectural Engineering			Variable	Y	( instructor and department chair consent )		-
 CAE	3991	Co-op Experience I	0	0	0	N	( sophomore standing & good academic standing & Civil and Architectural Engineering and Construction Management Co-op coordinator and department chair consent )		
 CAE	3992	Co-op Experience II	0	0	0	N	( sophomore standing & good academic standing & Civil and Architectural Engineering and Construction Management Co-op coordinator and department chair consent )		
-CAE	4461	Water Reclamation and Treatment Systems	3	0	3	N	( department chair consent )		
+CAE	4461	Water Reclamation and Treatment Systems	3	0	3	N	( ARE-3461 | CVE-3201 | CVE-3202 )		
 CAE	4511	Analysis of Structures by Matrix Methods	3	0	3	N	( CAE-3511 | CAE-3512 )		
 CAE	4512	Introduction to the Finite Element Method	3	0	3	N	( CAE-3511 | CAE-3512 )		
 CAE	4521	Design of Reinforced Concrete Structures II	3	0	3	N	( ( CAE-3511 | CAE-3512 ) & CAE-3521 )		
@@ -238,16 +238,16 @@ CAE	4811	Real Estate Development Economics	3	0	3	N	( junior standing )		-
 CAE	4840	Introduction to Artificial Intelligence in the Built Environment	3	0	3	N	( senior standing )		
 CAE	4861	Construction Law and Contracts	3	0	3	N			-
 CAE	4881	Sustainability and Resilience	3	0	3	N	( ( CAE-1871 | CAE-1873 ) & CON-3001 )		-
-CAE	4901	Architectural Design	2	4	4	N	( ( ( ARE-3161 & ARE-3121 & ARE-3151 ) | ( ARE-3451 & ARE-3441 & ARE-3461 ) | ( CAE-3511 & CAE-3521 & CAE-3561 ) ) & CON-3021 & CON-3061 )		-
-CAE	4902	Architectural Engineering and Construction Management Capstone II	2	2	4	N	( ARE-3101 & ARE-3401 & CAE-3501 & CON-3001 & ( ( ARE-3161 & ( ARE-3121 | ARE-3151 ) ) | ( ARE-3451 & ( ARE-3441 | ARE-3461 ) ) | ( CAE-3512 & CAE-3521 & CAE-3561 ) ) )	( Concurrent enrollment in -or prior completion of- the architectural engineering specialty elective as required in the current curriculum )	-
+CAE	4901	Architectural Design	2	4	4	N	( ( ( ARE-3161 & ARE-3121 & ARE-3151 ) | ( ARE-3451 & ARE-3441 & ARE-3461 ) | ( CAE-3511 & CAE-3521 & CAE-3561 ) ) & CON-3022 & CON-3061 )		-
+CAE	4902	Architectural Engineering and Construction Management Capstone	2	2	4	N	( ARE-3101 & ARE-3401 & CAE-3501 & CON-3001 & ( ( ARE-3161 & ( ARE-3121 | ARE-3151 ) ) | ( ARE-3451 & ( ARE-3441 | ARE-3461 ) ) | ( CAE-3512 & CAE-3521 & CAE-3561 ) ) )	( Concurrent enrollment in -or prior completion of- the architectural engineering specialty elective as required in the current curriculum )	-
 CAE	4980	Topics in Civil and Architectural Engineering			Variable	Y	( instructor and department chair consent )		-
 CAE	4991	Co-op Experience III	0	0	0	N	( CAE-3991 & good academic standing & Civil and Architectural Engineering and Construction Management Co-op coordinator and department chair consent )		
-CAE	4992	Co-op Experience IV	0	0	0	N	( CAE-3991 & good academic standing & Civil and Architectural Engineering and Construction Management Co-op coordinator and department chair consent )		
+CAE	4992	Co-op Experience IV	0	0	0	N	( CAE-3992 & good academic standing & Civil and Architectural Engineering and Construction Management Co-op coordinator and department chair consent )		
 CAE	4993	International Student Internship Experience	1	0	1	N			
 CAE	4994	Co-op Experience I - International Students	1	0	1	N			
 CAE	4995	Co-op Experience II - International Students	1	0	1	N			
 CAE	4999	Civil and Architectural Engineering Independent Study			Variable	Y	( instructor and department chair consent )		-
-CBE	1000	Introduction to BioMolecular Engineering	3	0	3	N			( BIE-1000 )
+CBE	1000	Introduction to Chemical and Biomolecular Engineering	3	0	3	N			( BIE-1000 )
 CBE	2010	Sophomore Seminar	1	0	1	N			( BIE-2010 )
 CBE	2100	Principles and Applications of Biotechnology	3	2	4	N	( BIO-2320 )		( BIE-2100 )
 CBE	2300	Informatics Computing	3	2	4	N			( BIE-2300 )
@@ -267,30 +267,30 @@ CBE	4100	Synthetic Biology and Metabolic Engineering	3	0	3	N	( CBE-3100 )		( BIE
 CBE	4200	Engineering Controlled Drug Delivery and Nanomedicine	2	2	3	N	( CBE-3200 )		( BIE-4200 )
 CBE	4500	Process Engineering Lab	1	4	3	N	( CBE-3400 & CBE-3500 )		( BIE-4500 )
 CBE	4600	Bio Process Control	2	2	3	N	( CBE-3400 )		( BIE-4600 )
-CBE	4901	BioMolecular Engineering Senior Design I	2	3	3	N	( senior standing in biomolecular engineering and completion of all core courses through junior year or an approved plan of study that shows that graduation will be achieved within three semesters of starting CBE-4901 )		( BIE-4901 )
-CBE	4902	BioMolecular Engineering Senior Design II	2	3	3	N	( CBE-4901 )		( BIE-4902 )
-CBE	4980	Topics in BioMolecular Engineering			Variable	Y	( instructor consent )		
+CBE	4901	Chemical and Biomolecular Engineering Senior Design I	2	3	3	N	( senior standing in biomolecular engineering and completion of all core courses through junior year or an approved plan of study that shows that graduation will be achieved within three semesters of starting CBE-4901 )		( BIE-4901 )
+CBE	4902	Chemical and Biomolecular Engineering Senior Design II	2	3	3	N	( CBE-4901 )		( BIE-4902 )
+CBE	4980	Topics in Chemical and Biomolecular Engineering			Variable	Y	( instructor consent )		
 CBE	4991	Co-op Experience III	0	0	0	N	( CBE-3992 & co-op coordinator and department chair consent )		( CBE-4991 )
 CBE	4992	Co-op Experience IV	0	0	0	N	( CBE-3992 & co-op coordinator and department chair consent )		( CBE-4992 )
 CBE	4993	International Student Internship Experience	1	0	1	N	( sophomore standing )		
 CBE	4994	Co-op Experience I - International Students	1	0	1	N	( sophomore standing )		
 CBE	4995	Co-op Experience II - International Students	1	0	1	N	( sophomore standing )		
-CBE	4999	BioMolecular Engineering Independent Study			Variable	Y	( program director and department chair consent )		( BIE-4999 )
+CBE	4999	Chemical and Biomolecular Engineering Independent Study			Variable	Y	( program director and department chair consent )		( BIE-4999 )
 CHM	1010	Chemistry I	3	2	4	N	( one year of high school chemistry with a grade of C or better )		( CHM-1010A )
 CHM	1010A	Chemistry I	4	2	4	N	( no high school chemistry | high school chemistry more than five years ago )		( CHM-1010 )
-CHM	1020	Chemistry II	3	2	4	N	( CHM-1010 )		-
-CHM	1050	Chemistry for Life Sciences I	3	2	4	N	( one year of high school chemistry )		( CHM-1010 & CHM-1055 )
+CHM	1020	Chemistry II	3	2	4	N	( CHM-1010 | CHM-1010A )		-
+CHM	1050	Chemistry for the Life Sciences I	3	2	4	N	( one year of high school chemistry )		( CHM-1010 & CHM-1055 )
 CHM	1055	Bridge to Chemistry for Life Sciences II	1	0	1	N	( CHM-1010 )		( CHM-1050 )
-CHM	1250	Chemistry for Life Sciences II	3	2	4	N	( CHM-1050 )		( CHM-1020 )
+CHM	1250	Chemistry for the Life Sciences II	3	2	4	N	( CHM-1050 )		( CHM-1020 )
 CHM	1310	Chemistry of Food Molecules	3	2	4	N			-
 CHM	2210	Organic Chemistry I	3	2	4	N	( CHM-1010 )		-
 CHM	2220	Organic Chemistry II	3	0	3	N	( CHM-2210 )		-
 CHM	2225	Organic Chemistry II Laboratory	0	4	2	N		( CHM-2220 )	-
 CHM	2310	Biochemistry	3	2	4	N	( CHM-1020 )		-
 CHM	3510	Advanced Analytical Chemistry	2	2	3	N	( CHM-1020 )		-
-CHM	3650	Environmental Chemistry	2	2	3	N	( CHM-1010 | CHM-1050 )		-
-CHM	3710	Polymer Chemistry	3	0	3	N	( CHM-1010 )		-
-CHM	3850	Food Chemistry	3	0	3	N	( CHM-1010 | CHM-1310 | CHM-1050 )		-
+CHM	3650	Environmental Chemistry	2	2	3	N	( CHM-1010 | CHM-1010A | CHM-1050 )		-
+CHM	3710	Polymer Chemistry	3	0	3	N	( CHM-1010 | CHM-1010A )		-
+CHM	3850	Food Chemistry	3	0	3	N	( CHM-1010 | CHM-1010A | CHM-1310 | CHM-1050 )		-
 CHM	4980	Topics in Chemistry			Variable	Y	( instructor consent )		-
 CHM	4999	Chemistry Independent Study			Variable	Y	( instructor and department chair consent )		-
 COM	1001	College Writing	3	0	3	N			-
@@ -342,8 +342,8 @@ CSC	1001	Problem Solving for Programming	2	2	3	N
 CSC	1020	Data Structures, I/O, and Graphical Interfaces	4	2	5	N	( CSC-1010 | CSC-1110 )		( CSC-1120 | CSC-1120A )
 CSC	1110	Software Development	3	2	4	N			( CSC-1110A | ( CSC-1010 & CSC-1020 ) )
 CSC	1110A	Software Development	4	2	4	N			( CSC-1110 | ( CSC-1010 & CSC-1020 ) )
-CSC	1120	Data Structures and Graphical Interfaces	3	2	4	N	( CSC-1110 )		( CSC-1120A | CSC-1020 )
-CSC	1120A	Data Structures and Graphical Interfaces	4	2	4	N	( CSC-1110 )		( CSC-1120 | CSC-1020 )
+CSC	1120	Data Structures and Graphical Interfaces	3	2	4	N	( CSC-1110 | CSC-1110A )		( CSC-1120A | CSC-1020 )
+CSC	1120A	Data Structures and Graphical Interfaces	4	2	4	N	( CSC-1110 | CSC-1110A )		( CSC-1120 | CSC-1020 )
 CSC	1310	Introduction to Programming with Python	2	2	3	N			( CSC-1110 & CSC-1120 )
 CSC	2210	Procedural and Object-Oriented C++	4	0	4	N	( CSC-1120 | CSC-1020 )		( CSC-2212 )
 CSC	2212	Procedural and Object-Oriented C++	3	2	4	N	( CSC-1110 | CSC-1010 )	( CSC-1120 | CSC-1020 )	( CSC-2210 )
@@ -382,8 +382,8 @@ CSC	4981	Topics in Computer Science with Lab			Variable	Y	( instructor consent )
 CSC	4999	Computer Science Independent Study			Variable	Y	( instructor and department chair consent )		-
 CSE	3991	Co-op Experience I	0	0	0	N	( sophomore standing & good academic standing & co-op coordinator and department chair consent )		
 CSE	3992	Co-op Experience II	0	0	0	N	( sophomore standing & good academic standing & co-op coordinator and department chair consent )		
-CSE	4991	Co-op Experience III	0	0	0	N	( CSE-3991 & good academic standing & co-op coordinator and department chair consent )		
-CSE	4992	Co-op Experience IV	0	0	0	N	( CSE-3991 & good academic standing & co-op coordinator and department chair consent )		
+CSE	4991	Co-op Experience III	0	0	0	N	( CSE-3992 & good academic standing & co-op coordinator and department chair consent )		
+CSE	4992	Co-op Experience IV	0	0	0	N	( CSE-3992 & good academic standing & co-op coordinator and department chair consent )		
 CSE	4993	International Student Internship Experience	1	0	1	N			
 CSE	4994	Co-op Experience I - International Students	1	0	1	N			
 CSE	4995	Co-op Experience II - International Students	1	0	1	N			
@@ -397,10 +397,10 @@ CVE	3251	Design of Municipal Potable Water and Wastewater Treatment Plants	2	2	3
 CVE	3252	Design of Water and Wastewater Treatment Plants	3	0	3	N	( CVE-3202 )		
 CVE	3301	Principles of Soils and Geotechnical Engineering	2	2	3	N	( ( CAE-1871 | CAE-1873 ) & CAE-2512 )		-
 CVE	3601	Principles of Transportation Engineering	3	0	3	N	( junior standing )		-
-CVE	3611	Traffic Engineering	3	0	3	N	( CVE-3601 & MTH-2480 )		-
+CVE	3611	Traffic Engineering	3	0	3	N	( CVE-3601 )		-
 CVE	3661	Geometric Design of Roadways	3	0	3	N	( ( CVE-2851 | CVE-2853 ) & CVE-3601 )		-
 CVE	3701	Principles of Water Resources Engineering	2	2	3	N	( CAE-2711 )		-
-CVE	3721	Analysis and Design of Potable Water Distribution Systems and Wastewater Collection Systems	3	0	3	N	( CVE-3701 )		-
+CVE	3721	Design of Water Distribution and Wastewater Collection Systems	3	0	3	N	( CVE-3701 )		-
 CVE	3741	Design of Stormwater Management Systems	3	0	3	N	( CVE-3701 )		-
 CVE	3811	Principles of Site Development	3	0	3	N	( ( CVE-2851 | CVE-2853 ) & junior standing )		-
 CVE	3980	Topics in Civil Engineering			Variable	Y	( instructor and department chair consent )		-
@@ -414,18 +414,18 @@ CVE	4611	Traffic Analysis	3	0	3	N	( CVE-3611 )
 CVE	4621	Design and Planning of Airports	3	0	3	N	( CVE-3601 )		
 CVE	4631	Design of Bridges	3	0	3	N	( ( CAE-3511 | CAE-3512 ) & CAE-3521 & CAE-3561 )		
 CVE	4661	Pavement Design	3	0	3	N	( ( CAE-1871 | CAE-1873 ) & CVE-3611 )		
-CVE	4671	Traffic Saefty	3	0	3	N	( CVE-3601 )		
+CVE	4671	Traffic Safety	3	0	3	N	( CVE-3601 )		
 CVE	4681	Traffic Control	3	0	3	N	( CVE-3601 )		
 CVE	4721	Hydraulic Design	2	2	3	N	( CVE-3701 )		
 CVE	4741	Hydrology	3	0	3	N	( CVE-3701 & MTH-2480 )		
-CVE	4901	Civil Engineering Capstone Alternatives Analysis	2	4	4	N	( senior standing & cumulative and major GPA greater than or equal to 2.00, successful completion of each of the three required specialty courses in the student's specialty area )	( CON-3001 & CVE-3301 )	-
-CVE	4902	Civil Engineering Capstone Detailed Design	2	2	4	N	( CVE-4901 & ( senior standing, cumulative and major GPA greater than or equal to 2.00 ) )	( Concurrent enrollment in or prior completion of the specialty elective as required in the current Civil Engineering curriculum )	-
+CVE	4901	Civil Engineering Capstone Alternatives Analysis	2	4	4	N	( senior standing & cumulative and major GPA greater than or equal to 2.00, successful completion of five courses from the following list: upper division civil engineering electives, CON 3001, and CVE 3301 )	( CON-3001 & CVE-3301 )	-
+CVE	4902	Civil Engineering Capstone Detailed Design	2	2	4	N	( CVE-4901 & ( senior standing, cumulative and major GPA greater than or equal to 2.00, successful completion of five courses from the following list: upper division civil engineering electives, CON 3001, and CVE 3301 ) )	( Concurrent enrollment in or prior completion of the specialty elective as required in the current Civil Engineering curriculum )	-
 CVE	4980	Topics in Civil Engineering			Variable	Y	( instructor and department chair consent )		-
 CVE	4999	Civil Engineering Independent Study			Variable	Y	( program director and department chair consent )		-
 CYB	1980	Pre-Professional Cybersecurity Topics	3	0	3	Y			
-CYB	2001	Introduction to Cybersecurity Principles	3	0	3	N	( CSC-1110 | CSC-1010 | CSC-2210 | CSC-2212 | CSC-1310 )		-
+CYB	2001	Introduction to Cybersecurity Principles	3	0	3	N	( CSC-1110 | CSC-1020 | CSC-1010 | CSC-2210 | CSC-2212 | CSC-1310 )		-
 CYB	2011	Foundations of Information Security	2	2	3	N	( ( MTH-1110 | MTH-1110A | MTH-1080 | MTH-1080A ) & ( CBE-2300 | CPE-1000 | CPE-1040 | CSC-1310 | CSC-1010 | CSC-1110 | CSC-2623 | ELE-1601 ) )		-
-CYB	2311	Introduction to Applied Cryptography	2	2	3	N	( CSC-1120 & MTH-2310 )		-
+CYB	2311	Introduction to Applied Cryptography	2	2	3	N	( ( CSC-1120 | CSC-1020 ) & MTH-2310 )		-
 CYB	2980	Topics in Cybersecurity			Variable	Y	( instructor consent )		-
 CYB	3551	Digital Forensics	2	2	3	N	( CSC-3210 )		-
 CYB	4540	Network Security Tools and Practices	2	2	3	N	( SWE-2512 )	( CSC-3210 )	( SWE-4540 )
@@ -458,13 +458,13 @@ ELE	1601	Introduction to Programming for EEs	3	0	3	N			-
 ELE	2001	Electric Circuits I: Theory and Applications	3	2	4	N	( high school physics )	( MTH-1110 )	( ELE-2021 )
 ELE	2011	Electric Circuits II: Theory and Applications	4	0	4	N	( ELE-2001 & MTH-1120 )	( MTH-2140 )	( ELE-2022 )
 ELE	2022	Bridge Electric Circuits	3	2	4	N	( ELE-2021 ) 	( MTH-2140 )	
-ELE	2051	Circuit Theory for Mechanical Engineering	3	0	3	N	( High school physics )	( MTH-1110 )	-
+ELE	2051	Circuit Theory and Analysis	3	0	3	N	( High school physics )	( MTH-1110 )	-
 ELE	2610	Embedded Systems	3	2	4	N	( ELE-2001 & ( ELE-1601 | ELE-2801 ) )		-
 ELE	2801	Bridge Digital Design and Procedural Programming	3	2	4	N	( ELE-1801 )		-
 ELE	3101	Electronics I	3	2	4	N	( ELE-2011 )		-
 ELE	3111	Electronics II	2	2	3	N	( ELE-3101 )		-
 ELE	3151	Bridge Electronics II	3	2	4	N	( ELE-2011 & ( ELE-3101 | ELE-3141 ) )		-
-ELE	3201	Electromagnetics and Transmission Lines	3	2	4	N	( ELE-2011 & MTH-2130 & MTH-2130 & PHY-1120 )		-
+ELE	3201	Electromagnetics and Transmission Lines	3	2	4	N	( ELE-2011 & MTH-2130 & MTH-2140 & PHY-1120 )		-
 ELE	3300	Signals and Systems	3	0	3	N	( ELE-2011 & MTH-2140 )		-
 ELE	3310	Introduction to Probability and Random Processes	3	0	3	N	( ELE-3300 )		-
 ELE	3320	Digital Signal Processing	2	2	3	N	( ELE-3300 & ( CSC-1310 | CPE-2600 | ELE-1601 | ELE-2801 ) )		-
@@ -516,7 +516,7 @@ HON	2010	Community Centered Design	1	0	1	N	( HON-2051 & acceptance to the MSOE h
 HON	2011	Honors Practicum	1	0	2	N	( HON-2051 )		-
 HON	2051	Honors Seminar I	2	2	3	N			-
 HON	2052	Honors Seminar II	2	2	3	N	( HON-2051 & HON-2011 )		-
-HON	2060	Honors Travel Experience	0	0	0	N	( HON-2052 )		-
+HON	2060	Honors Travel Experience	0	0	0	N			-
 HON	2980	Honors Special Topics			Variable	Y	( instructor consent )		-
 HON	2999	Honors Independent Study			Variable	Y	( instructor and department chair consent )		-
 HON	3060	Honors Research/Entrepreneur Experience	0	0	0	Y	( HON-2060 )		-
@@ -531,7 +531,7 @@ HST	1021	Computing History	3	0	3	N			-
 HST	2011	American Revolution	3	0	3	N			-
 HST	2012	Civil War and Reconstruction	3	0	3	N			-
 HST	2014	History of US World's Fairs	3	0	3	N			-
-HST	2015	Topics in 20th Century Am History	3	0	3	N			-
+HST	2015	Topics in Twentieth Century American History	3	0	3	N			-
 HST	2021	Topics in Modern European History	3	0	3	N			-
 HST	2022	German History	3	0	3	N			-
 HST	2031	World War II	3	0	3	N			-
@@ -576,8 +576,8 @@ IND	3992	Co-op Experience II	0	0	0	N	( sophomore standing & good academic standi
 IND	4110	Research Methods	3	0	3	N	( IND-2030 & COM-2001 )		-
 IND	4120	Healthcare Systems Engineering	3	0	3	N	( ( IND-3600 & ( IND-3820 | IND-3820 ) & IND-2030 ) & instructor consent )		-
 IND	4210	Computer-Aided Manufacturing/CNC Machining/Additive Manufacturing	2	2	3	N	( ( MEC-1602 & MEC-2501 & IND-3210 ) | instructor consent )		-
-IND	4310	Production Planning and Inventory Control	2	2	3	N	( IND-2030 & IND-3820 )		-
-IND	4320	Facilities Design	2	2	3	N	( IND-3820 )		-
+IND	4310	Production Planning and Inventory Control	2	2	3	N	( IND-2030 & IND-3810 )		-
+IND	4320	Facilities Design	2	2	3	N	( IND-3810 )		-
 IND	4330	Modern Manufacturing Processes	2	2	3	N	( MEC-2501 & IND-3400 & IND-3210 )		-
 IND	4410	Six Sigma for Engineers	3	0	3	N	( IND-2030 )		-
 IND	4430	Lean Manufacturing Enterprise for Engineers	3	0	3	N	( IND-2030 )		-
@@ -650,7 +650,7 @@ MEC	4873	Gas Turbines and Aircraft Engines	3	0	3	N	( MEC-3130 & MEC-3140 )		-
 MEC	4874	Renewable and Sustainable Energy Systems	3	0	3	N	( MEC-3130 )		-
 MEC	4875	Internal Combustion Engines	2	2	3	N	( MEC-2110 )		-
 MEC	4876	Aerospace Vehicle Performance	3	0	3	N	( MEC 2110 & MEC 3120 )		
-MEC	4901	Mechanical Engineering Capstone Design I	3	0	3	N	( senior standing )		-
+MEC	4901	Mechanical Engineering Capstone Design I	3	0	3	N	( senior standing & ( ( ( MEC-3310 & MEC-3320 ) & MEC-3130 ) | ( ( MEC-3310 & MEC-3320 ) & MEC-3220 ) | ( ( MEC-3310 & MEC-3320 ) & MEC-3060 ) | ( MEC-3130 & MEC-3220 ) | ( MEC-3130 & MEC-3060 ) | ( MEC-3220 & MEC-3060 ) ) )		-
 MEC	4902	Mechanical Engineering Capstone Design II	3	0	3	N	( MEC-4901 )		-
 MEC	4950	THL Bachelor's Thesis	3	0	3	N	( MEC-4901 & participation in the THL/MSOE exchange program )		-
 MEC	4980	Topics in Mechanical Engineering			Variable	Y	( instructor consent )		-
@@ -663,9 +663,9 @@ MEC	4999	Mechanical Engineering Independent Study			Variable	Y	( instructor and 
 MTH	1030	Quantitative Reasoning for Health Care Professionals	3	0	3	N			-
 MTH	1050	Finite Mathematics	4	0	4	N	( placement into MTH-1050 )		-
 MTH	1080	Precalculus Mathematics	4	0	4	N	( RSC-1070 or placement into MTH-1080 )		( MTH-1080A )
-MTH	1080A	Precalculus Mathematics	4	0	4	N	( RSC-1070 or placement into MTH-1080 )		( MTH-1080A )
+MTH	1080A	Precalculus Mathematics	4	1	4	N	( RSC-1070 or placement into MTH-1080 )		( MTH-1080A )
 MTH	1110	Calculus I	4	0	4	N	( MTH-1080 or placement in MTH-1110 )		( MTH-1110A )
-MTH	1110A	Calculus I	4	0	4	N	( MTH-1080 or placement in MTH-1110 )		( MTH-1110A )
+MTH	1110A	Calculus I	4	1	4	N	( MTH-1080 or placement in MTH-1110 )		( MTH-1110A )
 MTH	1120	Calculus II	4	0	4	N	( MTH-1110 )		-
 MTH	1840	Computer Applications in Actuarial Science	3	0	3	N	( Actuarial Science major or Actuarial Science program director consent )		-
 MTH	2130	Calculus III	4	0	4	N	( MTH-1120 )		-
@@ -687,7 +687,7 @@ MTH	3410	Linear Regression and Time Series	3	0	3	N	( ( MTH-2340 | MTH-2810 ) & (
 MTH	3999	Mathematics Independent Study			Variable	Y	( instructor and department chair consent )		-
 MTH	4130	Complex Analysis	3	0	3	N	( MTH-2130 & MTH-2140 )		-
 MTH	4150	Partial Differential Equations	3	0	3	N	( MTH-2130 & MTH-2140 )		-
-MTH	4170	Numerical Analysis	3	0	3	N	( MTH-2340 & ( BUS-2730 | CBE-2300 | CSC-1010 | CSC-1110 | CSC-1110A | CSC-1310 | ELE-1601 | ELE-2801 | MEC-1910 ) )		
+MTH	4170	Numerical Analysis	3	0	3	N	( MTH-1120 & ( BUS-2730 | CBE-2300 | CSC-1010 | CSC-1110 | CSC-1110A | CSC-1310 | ELE-1601 | ELE-2801 | MEC-1910 ) )		
 MTH	4980	Topics in Mathematics			Variable	Y	( instructor consent )		-
 MTH	4999	Mathematics Independent Study			Variable	Y	( instructor and department chair consent )		-
 MUS	0100	University Orchestra (not for credit)	0	0	0	Y	( audition or meeting with ensemble director )		-
@@ -697,12 +697,12 @@ MUS	0400	Concert Choir (not for credit)	0	0	0	Y	( audition or meeting with ensem
 MUS	0500	Pep Band (not for credit)	0	0	0	Y	( experience playing on a woodwind, brass, or percussion instrument )		-
 MUS	0600	Jazz Combo (not for credit)	0	0	0	Y	( audition or meeting with ensemble director )		-
 MUS	0700	Electronic Orchestra (not for credit)	0	0	0	Y	( meeting with instructor )		-
-MUS	1100	University Orchestra (for credit)	0	0	1	Y	( audition or meeting with ensemble director )		-
-MUS	1200	Jazz Ensemble (for credit)	0	0	1	Y	( audition or meeting with ensemble director )		-
-MUS	1300	Concert Band (for credit)	0	0	1	Y	( audition or meeting with ensemble director )		-
-MUS	1400	Concert Choir (for credit)	0	0	1	Y	( audition or meeting with ensemble director )		-
-MUS	1500	Pep Band (for credit)	0	0	1	Y	( experience playing on a woodwind, brass, or percussion instrument )		-
-MUS	1600	Jazz Combo (for credit)	0	0	1	Y	( audition or meeting with ensemble director )		-
+MUS	1100	University Orchestra (for credit)	1	0	1	Y	( audition or meeting with ensemble director )		-
+MUS	1200	Jazz Ensemble (for credit)	1	0	1	Y	( audition or meeting with ensemble director )		-
+MUS	1300	Concert Band (for credit)	1	0	1	Y	( audition or meeting with ensemble director )		-
+MUS	1400	Concert Choir (for credit)	1	0	1	Y	( audition or meeting with ensemble director )		-
+MUS	1500	Pep Band (for credit)	1	0	1	Y	( experience playing on a woodwind, brass, or percussion instrument )		-
+MUS	1600	Jazz Combo (for credit)	1	0	1	Y	( audition or meeting with ensemble director )		-
 MUS	4980	Topics in Music			Variable	Y	( instructor consent ) 		
 NAV	1001	Drill and Information Briefing	0	0	0	N			-
 NAV	1009	Introduction to Naval Science	2	0	2	N			-
@@ -740,7 +740,7 @@ NUR	3020	Chronic Health Challenges	3	6	5	N	( NUR-3010 & NUR-3011 )	( NUR-3021 )	
 NUR	3021	Acquisition of Psychomotor Skills and Integration of Clinical Reasoning II	0	3	1	N	( NUR-3011 )	( NUR-3020 )	-
 NUR	3030	Population Health (PBEL)	3	6	5	N	( ( NUR-2002 | NUR-2003 ) & NUR-2004  & ( NUR-2020 | NUR-2015 ) )		-
 NUR	3100	Principles of Electrocardiograph (ECG) Interpretation and Monitoring	2	0	2	N	( ( NUR-2002 | NUR-2004 ) & instructor consent )	( NUR-2002 | NUR-2004 )	-
-NUR	3320	Complementary and Integrative Health Therapies	2	0	2	N			-
+NUR	3320	Complementary and Integrative Health Therapies	3	0	3	N			-
 NUR	3950	Interprofessional Education (IPE)	0	0	0	N			-
 NUR	4001	Preparing for NCLEX Licensure Success	2	0	2	N	( NUR-4020 | NUR-4015 )		-
 NUR	4010	Supportive Care for End-of-Life, Mental Health, and Trauma-Informed Care	3	6	5	N	( ( NUR-3020 | NUR-3015 ) & ( NUR-3021 | NUR-3016 ) )		-
@@ -757,8 +757,8 @@ NUR	4993	International Student Internship Experience	1	0	1	N	( sophomore standin
 NUR	4999	Nursing Independent Study			Variable	Y	( instructor and department chair consent )		-
 PHL	2980	Topics in Philosophy			Variable	Y	( instructor consent )		-
 PHL	2999	Philosophy Independent Study			Variable	Y	( instructor and department chair consent )		-
-PHL	3101	Ethics for Professional Managers & Engineers	3	0	3	N			-
-PHL	3102	Ethics of Digital Technologies & AI	3	0	3	N			-
+PHL	3101	Ethics for Professional Managers and Engineers	3	0	3	N			-
+PHL	3102	Ethics of Digital Technologies and Artificial Intelligence	3	0	3	N			-
 PHL	3103	Bioethics	3	0	3	N			-
 PHL	3104	Eastern Philosophy	3	0	3	N			-
 PHL	3201	Introduction to Philosophy	3	0	3	N			-
@@ -785,7 +785,7 @@ PHY	1120	Physics II - Electricity, Magnetism, and Optics	3	2	4	N	( MTH-1110 & PH
 PHY	2600	Introduction to Optics and Photonics	2	2	3	N	( PHY-1110 & PHY-1120 )		-
 PHY	3530	Quantum and Modern Physics	3	0	3	N	( PHY-1120 )	( MTH-2140 | MTH-2340 )	-
 PHY	3550	Nuclear Physics	2	2	3	N	( PHY-1120 )		
-PHY	3570	Introduction Quantum Computing	3	0	3	N	( PHY-1110 & ( PHY-1120 | MTH-2340 ) )		
+PHY	3570	Introduction to Quantum Computing	3	0	3	N	( PHY-1110 & ( PHY-1120 | MTH-2340 ) )		
 PHY	3600	Lasers and Applications	2	2	3	N	( PHY-1120 )		-
 PHY	3700	Physics of Electronic Materials and Semiconductor Devices	3	2	4	N	( PHY-1120 & MTH-1120 )		-
 PHY	3810	Introduction to Biophysics	3	0	3	N	( PHY-1120 )		-
@@ -828,24 +828,24 @@ RSC	0101	Foundations of Student Success	1	0	1	N			-
 RSC	0102	Academic Coaching and Support	0	0	0	N	( RSC-0101 | referral by an MSOE faculty or staff member )		-
 RSC	0103	Perspective, Potential, and Purpose	1	0	1	N			-
 RSC	0104	Mind, Mood, and Movement	1	0	1	N			
-RSC	1010	First-Year Seminar I	0	0	0	N	( coordinator consent )		
-RSC	1011	First-Year Seminar II	0	0	0	N	( coordinator consent )		
+RSC	1010	First-Year Seminar I	1	0	1	N	( coordinator consent )		
+RSC	1011	First-Year Seminar II	1	0	1	N	( coordinator consent )		
 RSC	1070	Math Pathways	4	0	4	N	( Placement based on ALEKS score )		
-RSC	2010	Second-Year Seminar I	0	0	0	N	( coordinator consent )		
-RSC	2011	Second-Year Seminar II	0	0	0	N	( coordinator consent )		
-RSC	3010	Third-Year Seminar I	0	0	0	N	( coordinator consent )		
-RSC	3011	Third-Year Seminar II	0	0	0	N	( coordinator consent )		
-RSC	4010	Fourth-Year Seminar I	0	0	0	N	( coordinator consent )		
-RSC	4011	Fourth-Year Seminar II	0	0	0	N	( coordinator consent )		
+RSC	2010	Second-Year Seminar I	1	0	1	N	( coordinator consent )		
+RSC	2011	Second-Year Seminar II	1	0	1	N	( coordinator consent )		
+RSC	3010	Third-Year Seminar I	1	0	1	N	( coordinator consent )		
+RSC	3011	Third-Year Seminar II	1	0	1	N	( coordinator consent )		
+RSC	4010	Fourth-Year Seminar I	1	0	1	N	( coordinator consent )		
+RSC	4011	Fourth-Year Seminar II	1	0	1	N	( coordinator consent )		
 SCI	1610	Environmental Science	3	2	4	N			-
 SCI	2000	Sound and Light	3	0	3	N	( MTH-1110 )		-
 SCI	2410	Limnology: The Science of Inland Waters	3	0	3	N	( ( CHM-1010 | CHM-1050 ) & ( BIO-1110 | one year of high school biology ) )		-
 SCI	3010	Structure and Properties of Modern Materials	3	0	3	N	( CHM-1010 )		-
 SCI	3610	Science of Climate Change	3	0	3	N	( ( CHM-1010 | CHM-1050 ) & ( MTH-2480 | MTH-2450 | MTH-2430 | MTH-2410 ) )		
-SCI	3611	Science of Climate Change	4	0	4	N	( ( CHM-1010 | CHM-1050 ) & ( MTH-2480 | MTH-2450 | MTH-2430 | MTH-2410 ) )		-
+SCI	3611	Science of Climate Change	4	0	4	N	( CHM-1010 | CHM-1050 )		-
 SCI	3700	Physical Geology	3	0	3	N	( PHY-1110 )		
-SCI	3701	Physical Geology	3	0	3	N	( PHY-1110 )		-
-SCI	3750	Nanoscience and Nanotechnology	3	0	3	N	( CHM-1010 | CHM-1050 )		-
+SCI	3701	Physical Geology	4	0	4	N	( PHY-1110 )		-
+SCI	3750	Nanoscience and Nanotechnology	3	0	3	N	( CHM-1010 | CHM-1010A | CHM-1050 )		-
 SCI	3810	Scientific Reasoning in Preparation for MCAT Success	2	2	3	N	( CHM-1020 & CHM-2310 & CHM-2220 & PHY-1020 )		
 SCI	4980	Topics in Science			Variable	Y	( instructor consent )		-
 SOC	1001	Foundations of Sociology	3	0	3	N			-
@@ -854,7 +854,7 @@ SOC	2999	Sociology Independent Study			Variable	Y	( instructor and department ch
 SOC	3001	Cybercrime: Human Perspectives	3	0	3	N	( COM-2001 & junior standing )		
 SOC	3980	Topics in Sociology			Variable	Y	( instructor consent )		-
 SOC	3999	Sociology Independent Study			Variable	Y	( instructor and department chair consent )		-
-SOC	4001	Digital Society	3	0	3	N	( COM-2001 & ( junior standing & instructor consent ) )		-
+SOC	4001	Digital Society	3	0	3	N	( COM-2001 & ( sophomore standing & instructor consent ) )		-
 SOC	4980	Topics in Sociology			Variable	Y	( instructor consent )		-
 SOC	4999	Sociology Independent Study			Variable	Y	( instructor and department chair consent )		-
 SPN	1001	Elementary Spanish	2	2	3	N			-
@@ -884,7 +884,7 @@ SWE	4980	Topics in Software Engineering			Variable	Y	( instructor consent )		-
 SWE	4981	Topics in Software Engineering with Lab			Variable	Y	( instructor consent )		-
 SWE	4999	Software Engineering Independent Study			Variable	Y	( instructor and department chair consent )		-
 SWE	5980	Topics in Software Engineering	4	0	4	Y	( instructor consent )		
-SWE	5981	Topics in Software Engineering with Lab			Variable	Y	( instructor consent )		
+SWE	5981	Topics in Software Engineering with Laboratory			Variable	Y	( instructor consent )		
 TCM	1010	Argument and Persuasion	3	0	3	N			-
 TCM	1020	Writing for Digital Media	3	0	3	N	( COM-1001 )		-
 TCM	2010	Interpersonal Communication	3	0	3	N			-
@@ -930,7 +930,7 @@ UXD	3020	Design for Chat and Voice	3	0	3	N	( COM-2001 & UXD-1001 & sophomore sta
 UXD	3025	UX Research II: Advanced Methods	3	0	3	N	( UXD-2025 & ( MTH-2450 | MTH-2410 | MTH-2430 | MTH-2480 )  & junior standing )		
 UXD	3030	Data Visualization	3	0	3	N	( COM-2001 & junior standing )		-
 UXD	3035	Managing Design Projects	3	0	3	N	( COM-2001 )		
-UXD	3040	Agile Project Management	3	0	3	N	( junior standing )		-
+UXD	3040	Agile Project Management	3	0	3	N	( COM-2001 & junior standing )		-
 UXD	3045	Conversational AI Design	3	0	3	N	( COM-2001 & UXD-1001 )		
 UXD	3050	Search Engine Optimization	3	0	3	N	( COM-2001 & UXD-1001 & sophomore standing )		-
 UXD	3055	Defending Design Decisions	3	0	3	N	( COM-1001 & COM-2001 & COM-3001 & junior standing )		
@@ -944,7 +944,7 @@ UXD	4040	UX in Transportation	3	0	3	N	( COM-2001 & UXD-1001 & junior standing )	
 UXD	4060	UX in Healthcare	3	0	3	N	( COM-2001 & junior standing )		-
 UXD	4810	UX Practicum	1	0	3	N	( enrollment in the UX program as a major or minor, sophomore standing, academic advisor and UX program director consent )		
 UXD	4820	UX Internship I	1	0	3	N	( enrollment in the UX program as a major or minor, sophomore standing, academic advisor and UX program director consent )		
-UXD	4830	UX Internship II	1	0	3	N	( enrollment in the UX program as a major or minor, sophomore standing, academic advisor and UX program director consent )		
+UXD	4830	UX Internship II	1	0	3	N	( UXD-4820 & enrollment in the UX program as a major, junior standing, academic advisor and UX program director consent )		
 UXD	4901	UX Senior Design	1	0	3	N	( completion of core courses through junior year--a maximum of two may be missing--or a plan of study to complete the degree by within one term of completing UXD-4901. The plan of study must be approved by the UX program director. )		-
 UXD	4980	Topics in User Experience			Variable	Y	( instructor consent )		-
 UXD	4993	International Student Internship Experience	1	0	1	N	( sophomore standing )		
@@ -953,7 +953,7 @@ UXD	4999	User Experience Independent Study			Variable	Y	( instructor and departm
 # Transfer target courses
 CPE	1040	Transfer Programming for Computer Engineers	4	0	4	N			
 CPE	1140	Transfer Data Structures for Computer Engineers	4	0	4	N	( CPE-1040 )		
-CSC	1010	Introduction to Java Development	2	2	3	N			( CSC-1110 | CSC-1110A )
+CSC	1010	Introductory Java Development	2	2	3	N			( CSC-1110 | CSC-1110A )
 ELE	1801	Transfer Digital Logic and Embedded Systems	2	2	3	N	 		-
 ELE	2021	Transfer Electric Circuits	3	2	4	N			
 ELE	3141	Transfer Electronics	2	2	3	N	( ( typical AAS Electronic Devices II and II or equivalent ) & ELE-2001 )		-
@@ -1107,9 +1107,13 @@ ELC	Pyth	Computer Programming Elective	2	2	3	N
 ELC	RISK	Bi-annual Actuarial Science Course	3	0	3	N			
 ELC	ACmp	Advanced Computing Elective	2	2	3	N			
 ELC	RSci	Raider Core Science Elective	3	0	3	N			
+ELC	Expl	Major Exploration Choice	3	0	3	N			
+ELC	BAn	Business Analytics Choice for Business Analysis and Improvement Minor	3	0	3	N			
+ELC	AIML	Machine Learning Techniques Choice for Applied AI Minor	1	0	1	N			
+ELC	AIUX	Elective for Applied AI Minor	3	0	3	N			
 
 # Graduate classes
-BME	5210	Medical Imaging Systems	3	2	4	N	( ELE-3300 )		( BME-4210 )
+BME	5210	Medical Imaging Systems	3	2	4	N	( CSC-4611 | ELE-3300 | CSC-5611 | CSC-5616 | CSC-6621 )		( BME-4210 )
 BME	5211	Medical Imaging Systems	3	2	4	N	( CSC-4611 | CSC-5611 | CSC-5616 | CSC-6621 | ELE-3300 )		( BME-4210 )
 BUS	5500	Statistics and Data Analytics	3	0	3	N	( admission to graduate program )		
 BUS	5700	Marketing	3	0	3	N	( admission to graduate program )		
@@ -1126,22 +1130,22 @@ ARE	5431	District Energy Mechanical Systems	3	0	3	N	( ARE-5451 )		-
 ARE	5451	Design of Mechanical Systems II	3	0	3	N	( ARE-3451 )		-
 ARE	5452	Design of Hydronic Systems	3	0	3	N	( ARE-5451 )		-
 ARE	5453	Indoor Air Quality	3	0	3	N	( ARE-3451 )		-
-ARE	5871	Commissioning	3	0	3	N	( ARE-5451 | ARE-5161 )		-
+ARE	5871	Commissioning	3	0	3	N	( ARE-3451 | ARE-3161 )		-
 ARE	5980	Topics in Architectural Engineering			Variable	Y	( instructor consent )		
 CAE	5461	Water Reclamation and Treatment Systems	3	0	3	N	( graduate program director or department chair consent )		-
-CAE	5511	Analysis of Structures by Matrix Methods	3	0	3	N	( CAE-3511 & graduate program director consent )		-
+CAE	5511	Analysis of Structures by Matrix Methods	3	0	3	N	( ( CAE-3511 | CAE-3512 ) & graduate program director consent )		-
 CAE	5512	Introduction to the Finite Element Method	3	0	3	N	( CAE-3511 & CAE-5511 )		-
-CAE	5521	Design of Reinforced Concrete Structures II	3	0	3	N	( CAE-3511 & CAE-3521 )		-
+CAE	5521	Design of Reinforced Concrete Structures II	3	0	3	N	( ( CAE-3511 | CAE-3512 ) & CAE-3521 )		-
 CAE	5522	Design of Precast Concrete Structures	3	0	3	N	( CAE-3511 & CAE-3521 )		-
-CAE	5551	Design of Masonry Structures	3	0	3	N	( CAE-3511 & CAE-3521 )		-
-CAE	5561	Design of Steel Structures II	3	0	3	N	( CAE-3511 & CAE-3561 )		-
-CAE	5571	Design of Wood and Timber Structures	3	0	3	N	( CAE-3511 )		-
-CAE	5591	Design of Structural Systems	3	0	3	N	( CAE-3511 & CAE-3521 & CAE-3561 )		-
+CAE	5551	Design of Masonry Structures	3	0	3	N	( ( CAE-3511 | CAE-3512 ) & CAE-3521 )		-
+CAE	5561	Design of Steel Structures II	3	0	3	N	( ( CAE-3511 | CAE-3512 ) & CAE-3561 )		-
+CAE	5571	Design of Wood and Timber Structures	3	0	3	N	( CAE-3511 | CAE-3512 )		-
+CAE	5591	Design of Structural Systems	3	0	3	N	( ( CAE-3511 | CAE-3512 ) & CAE-3521 & CAE-3561 )		-
 CAE	5840	Introduction to Artificial Intelligence in the Built Environment	3	0	3	N	( senior standing or graduate standing )		-
 CON	5011	Lean Construction and Resource Management	3	0	3	N	( CON-3001 & senior standing )		-
 CON	5052	Project Acquisition and Business Development	3	0	3	N	( graduate standing or program director or department chair consent )		-
 CON	5053	Construction Project Leadership	3	0	3	N	( CON-3001 & senior standing )		-
-CON	5980	Topics in Computer Science			Variable	Y	( instructor consent )		-
+CON	5980	Topics in Construction Management			Variable	Y	( instructor consent )		-
 CSC	5120	Software Development for Machine Learning	4	0	4	N	( ( CSC-1110 | CSC-1310 | ELE-2610 ) & instructor consent )		
 CSC	5201	Microservices and Cloud Computing	4	0	4	N	( CSC-5120 | CSC-1120 )		
 CSC	5241	GPU Programming	4	0	4	N	( CSC-2210 | CSC-2212 | CPE-2600 )		
@@ -1152,7 +1156,7 @@ CSC	5616	ML for Signal Processing Applications	4	0	4	N	( ( MTH-2810 | MTH-5810 |
 CSC	5651	Deep Learning in Signal Processing	4	0	4	N	( ( MTH-5810 | MTH-2340 | MTH-2130 ) & ( CSC-5610 | ELE-3320 | CSC-3310 | CSC-2621 ) & instructor consent )		
 CSC	5661	Reinforcement Learning	4	0	4	N	( ( MTH-5810 | ( ( MTH-2340 & MTH-2480 ) | ( MTH-2810 & MTH-2480 ) ) ) & ( CSC-5610 | CSC-2621 | CSC-3621 ) & instructor consent )		
 CSC	5980	Topics in Computer Science	4	0	4	Y	( instructor consent )		-
-CSC	5981	Topics in Computer Science with Lab			Variable	Y	( instructor consent )		-
+CSC	5981	Topics in Computer Science with Laboratory			Variable	Y	( instructor consent )		-
 CSC	6605	Machine Learning Production Systems	4	0	4	N	( ( CSC-4201 | CSC-5201 ) & ( CSC-5610 | CSC-5601 | CSC-4601 | CSC-3621 ) )		
 CSC	6607	LLMs Production Applications	4	0	4	N	( ( CSC-4201 | CSC-5201 ) & ( CSC-2621 | CSC-3621 | CSC-5610 | BUS-5900 ) & instructor consent )		
 CSC	6608	ML on Embedded Systems	4	0	4	N	( CSC-5616 & instructor consent )		
@@ -1165,19 +1169,19 @@ CSC	6999	Computer Science Independent Study			Variable	Y	( instructor consent )
 CSC	7901	Machine Learning Capstone	4	0	4	N	( within one year of degree completion )		
 CSE	5994	Co-op Experience I - International Students	1	0	1	N			
 CSE	5995	Co-op Experience II - International Students	1	0	1	N			
-CVE	5201	Environmental and Water Law	3	0	3	N			-
-CVE	5211	Air Quality	3	0	3	N	( CVE-3201 )		-
+CVE	5201	Environmental and Water Law	3	0	3	N	( CVE-3201 | CVE-3202 | CVE-3701 )		-
+CVE	5211	Air Quality	3	0	3	N	( CVE-3201 | CVE-3202 )		-
 CVE	5221	Environmental Chemistry for Civil Engineers	3	0	3	N	( CHM-1010 )		-
-CVE	5222	Environmental Microbiology	3	0	3	N	( CHM-1010 )		-
-CVE	5241	Solid Waste Engineering and Design	3	0	3	N	( CVE-3201 & senior standing )	( CVE-3301 )	-
-CVE	5321	Design of Foundations	3	0	3	N	( CAE-3511 & CAE-3521 & CVE-3301 )		-
+CVE	5222	Environmental Microbiology	3	0	3	N	( CVE-3201 | CVE-3202 )		-
+CVE	5241	Solid Waste Engineering and Design	3	0	3	N	( CVE-3201 | CVE-3202 )		-
+CVE	5321	Design of Foundations	3	0	3	N	( ( CAE-3511 | CAE-3512 ) & CAE-3521 & CVE-3301 )		-
 CVE	5331	Retaining Structures and Slope Stability	3	0	3	N	( CVE-3301 )		-
 CVE	5423	Ecological Aspects of Environmental Microbiology	3	0	3	N			-
 CVE	5611	Traffic Analysis	3	0	3	N	( CVE-3611 )		-
-CVE	5621	Design and Planning of Airports	3	0	3	N	( CVE-3611 )		-
-CVE	5631	Design and Bridges	3	0	3	N	( CAE-3511 & CAE-3521 & CAE-3561 )		-
+CVE	5621	Design and Planning of Airports	3	0	3	N	( CVE-3601 )		-
+CVE	5631	Design of Bridges	3	0	3	N	( ( CAE-3511 | CAE-3512 ) & CAE-3521 & CAE-3561 )		-
 CVE	5661	Pavement Design	3	0	3	N	( CVE-3611 & CAE-1871 )		-
-CVE	5681	Traffic Control	3	0	3	N	( CVE-3611 )		-
+CVE	5681	Traffic Control	3	0	3	N	( CVE-3601 )		-
 CVE	5721	Hydraulic Design	2	2	3	N	( CVE-3701 )		-
 CVE	5731	Physical Hydrogeology	3	0	3	N	( CVE-3701 & MTH-2140 )		-
 CVE	5741	Hydrology	3	0	3	N	( CVE-3701 & MTH-2480 )		-
@@ -1188,7 +1192,7 @@ EGR	5994	Co-op Experience I - International Students	1	0	1	N
 EGR	5995	Co-op Experience II - International Students	1	0	1	N			
 EGR	6010	System Dynamics Modeling	3	0	3	N			
 ELE	5142	Modern Electronic Systems	3	0	3	N	( ELE-3201 & ELE-3510 & ELE-3111 )		-
-ELE	5240	Advanced Electromagnetics and Antenna Theory	2	2	3	N	( ELE-3201 )		-
+ELE	5240	Advanced Electromagnetics and Antenna Theory	2	2	3	N	( ELE-3201 & ELE-2011 )		-
 ELE	5320	Applications of DSP	2	2	3	N	( ELE-3320 )		-
 ELE	5403	Specialty Electric Machines	2	2	3	N	( Graduate standing )		-
 ELE	5440	Power Electronics	3	0	3	N	( ELE-3101 )		-
@@ -1211,7 +1215,7 @@ MEC	5510	Applied Automation Control	2	2	3	N	( MEC-4310 | IND-3210 )
 MEC	5530	Applications of Perception in Robotics & Automation	2	2	3	N	( MEC-5510 )		
 MEC	5550	Advanced Mechatronics	2	2	3	N	( MEC-1910 & ELE-2051 )		
 MEC	5570	Design of Robotic Tooling and End Effectors	2	2	3	N	( MEC-3040 )		
-MEC	5601	MicroElectroMechanical System Fundamentals	3	0	3	N	( EGR-6010 & program director consent )		-
+MEC	5601	MicroElectroMechanical Systems Fundamentals	3	0	3	N	( EGR-6010 & program director consent )		-
 MEC	5675	Mechanics of Additively Manufactured and Anisotropic Materials	3	0	3	N	( MEC-2030 & MEC-3210 )		
 MEC	5676	Design for Additive Manufacturing	2	2	3	N	( MEC-5274 )		
 MEC	5770	Fluid Power Systems	2	2	3	N	( MEC-3120 & MEC-3320 )		

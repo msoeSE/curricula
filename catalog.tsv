@@ -4,29 +4,28 @@
 ACCT	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1709
 ACCT	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2065
 ACCT	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2143
-ACCT	2027	
+ACCT	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2227
 AE	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1681
 AE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2046
 AE	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2124
-# Updated for the next line, with a question left open in 2026 that was not written down: compare it with the 2026-2027 catalog.
 AE	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2208
 # Changes are expected for the next line, and are not approved yet (December 2026).
 AE	2028	
 AS	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1716
 AS	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2070
 AS	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2148
-AS	2027	
+AS	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2232
 AS	2028	
 BBA	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1712
 BBA	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2068
 BBA	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2146
-BBA	2027	
+BBA	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2230
 # The next line needs an update (December 2026).
 BBA	2028	
 BE	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1686
 BE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2050
 BE	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2128
-BE	2027	
+BE	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2212
 BE	2028	
 BEML	2024	https://csse.msoe.us/mlms/beml/
 BEML	2025	https://csse.msoe.us/mlms/beml/
@@ -37,45 +36,41 @@ BEML	2028
 BEPS	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1681
 BEPS	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2046
 BEPS	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2124
-# Updated for the next line, with a question left open in 2026 that was not written down: compare it with the 2026-2027 catalog.
 BEPS	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2208
 # Changes are expected for the next line, and are not approved yet (December 2026).
 BEPS	2028	
 BE_AI	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1686
 BE_AI	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2050
 BE_AI	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2128
-BE_AI	2027	
+BE_AI	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2212
 BE_AI	2028	
 BIOE	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1726
 BIOE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2078
 BIOE	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2156
-BIOE	2027	
+BIOE	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2240
 BIOE	2028	
 BMS	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1681
 BMS	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2046
 BMS	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2124
-# Updated for the next line, with a question left open in 2026 that was not written down: compare it with the 2026-2027 catalog.
 BMS	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2208
 # Changes are expected for the next line, and are not approved yet (December 2026).
 BMS	2028	
 BSCVE	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1682
 BSCVE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2047
 BSCVE	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2125
-# Updated for the next line, with a question left open in 2026 that was not written down: compare it with the 2026-2027 catalog.
 BSCVE	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2209
 # Changes are expected for the next line, and are not approved yet (December 2026).
 BSCVE	2028	
 BSS	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1681
 BSS	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2046
 BSS	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2124
-# Updated for the next line, with a question left open in 2026 that was not written down: compare it with the 2026-2027 catalog.
 BSS	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2208
 # Changes are expected for the next line, and are not approved yet (December 2026).
 BSS	2028	
 CE	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1690
 CE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2051
 CE	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2129
-CE	2027	
+CE	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2213
 CE	2028	
 CEML	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1823
 CEML	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2051
@@ -86,21 +81,16 @@ CEML	2028
 CM	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1685
 CM	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2049
 CM	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2127
-# Updated for the next line, with a question left open in 2026 that was not written down: compare it with the 2026-2027 catalog.
 CM	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2211
 # Changes are expected for the next line, and are not approved yet (December 2026).
 CM	2028	
 CONM	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1682
 CONM	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2047
 CONM	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2125
-# Not settled: the next line still has the slots of 2026, and is to be compared with the 2026-2027 catalog.
-CONM	2027	
-# Changes are expected for the next line, and are not approved yet (December 2026).
-CONM	2028	
 CS	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1680
 CS	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2045
 CS	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2123
-CS	2027	
+CS	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2207
 CS	2028	
 CSCE	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1680
 CSCE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2045
@@ -129,17 +119,17 @@ CSZ	2028
 CYB	2024	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2122
 CYB	2025	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2122
 CYB	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2122
-CYB	2027	
+CYB	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2321
 CYB	2028	
 EE	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1691
 EE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2052
 EE	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2130
-EE	2027	
+EE	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2214
 EE	2028	
 EEA	2024	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2052
 EEA	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2052
 EEA	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2130
-EEA	2027	
+EEA	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2214
 EEA	2028	
 EEML	2024	https://csse.msoe.us/mlms/eeml/
 EEML	2025	https://csse.msoe.us/mlms/eeml/
@@ -149,51 +139,49 @@ EEML	2028	https://csse.msoe.us/mlms/eeml/
 EEMT	2024	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2052
 EEMT	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2052
 EEMT	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2130
-EEMT	2027	
+EEMT	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2214
 EEMT	2028	
 EETM	2024	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2052
 EETM	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2052
 EETM	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2130
+# Not settled: the next line's slots differ from the catalog's map S2B, page 2214. The EE program is to be asked which is right.
 EETM	2027	
 EETM	2028	
 EEX	2024	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2052
 EEX	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2052
 EEX	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2130
-EEX	2027	
+EEX	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2214
 EEX	2028	
+EEXP	2027	https://catalog.msoe.edu/content.php?catoid=44&navoid=1623
 EWRE	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1682
 EWRE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2047
 EWRE	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2125
-# Not settled: the next line still has the slots of 2026, and is to be compared with the 2026-2027 catalog.
-EWRE	2027	
-# Not settled: the next line still has the slots of 2026, and is to be compared with the 2026-2027 catalog.
-EWRE	2028	
 FIN	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1710
 FIN	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2066
 FIN	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2144
-FIN	2027	
+FIN	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2228
 # The next line needs an update (December 2026).
 FIN	2028	
 IE	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1694
 IE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2055
 IE	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2133
-IE	2027	
+IE	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2217
 IE	2028	
 ME	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1684
 ME	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2048
 ME	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2126
-ME	2027	
+ME	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2210
 ME	2028	
 MGMT	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1712
 MGMT	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2068
 MGMT	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2146
-MGMT	2027	
+MGMT	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2230
 # The next line needs an update (December 2026).
 MGMT	2028	
 MRKT	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1708
 MRKT	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2064
 MRKT	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2142
-MRKT	2027	
+MRKT	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2226
 # The next line needs an update (December 2026).
 MRKT	2028	
 MSML	2024	https://csse.msoe.us/mlms/
@@ -204,25 +192,16 @@ MSML	2028	https://csse.msoe.us/mlms/
 MUNI	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1682
 MUNI	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2047
 MUNI	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2125
-# Not settled: the next line still has the slots of 2026, and is to be compared with the 2026-2027 catalog.
-MUNI	2027	
-# Changes are expected for the next line, and are not approved yet (December 2026).
-MUNI	2028	
-ND	2024	
-ND	2025	
-ND	2026	
-ND	2027	
-ND	2028	
 NU	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1693
 NU	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2054
 NU	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2132
-NU	2027	
+NU	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2216
 # The next line needs an update (December 2026).
 NU	2028	
 OPSYS	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1711
 OPSYS	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2067
 OPSYS	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2145
-OPSYS	2027	
+OPSYS	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2229
 OPSYS	2028	
 SE	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1679
 SE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2044
@@ -249,21 +228,13 @@ SEZ	2028
 STRE	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1682
 STRE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2047
 STRE	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2125
-# Not settled: the next line still has the slots of 2026, and is to be compared with the 2026-2027 catalog.
-STRE	2027	
-# Changes are expected for the next line, and are not approved yet (December 2026).
-STRE	2028	
 TRNSP	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1682
 TRNSP	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2047
 TRNSP	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2125
-# Not settled: the next line still has the slots of 2026, and is to be compared with the 2026-2027 catalog.
-TRNSP	2027	
-# Changes are expected for the next line, and are not approved yet (December 2026).
-TRNSP	2028	
 UX	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1692
 UX	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2053
 UX	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2131
-UX	2027	
+UX	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2215
 # The next line needs an update (December 2026).
 UX	2028	
 M_AE	2024	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2320
@@ -285,7 +256,7 @@ M_BE	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2255
 M_CE	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1854
 M_CE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2082
 M_CE	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2160
-M_CE	2027	
+M_CE	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2244
 M_CHM	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1843
 M_CHM	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2071
 M_CHM	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2149
@@ -293,7 +264,7 @@ M_CHM	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2233
 M_CYB	2024	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2170
 M_CYB	2025	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2170
 M_CYB	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2170
-M_CYB	2027	
+M_CYB	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2254
 M_DS	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1853
 M_DS	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2081
 M_DS	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2159
@@ -301,11 +272,12 @@ M_DS	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2243
 M_EE	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1857
 M_EE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2085
 M_EE	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2163
-M_EE	2027	
+M_EE	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2247
 M_ENT	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1852
 M_ENT	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2080
 M_ENT	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2158
 M_ENT	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2242
+M_FAI	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2319
 M_FI	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1831
 M_FI	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2059
 M_FI	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2137
@@ -313,7 +285,7 @@ M_FI	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2221
 M_GER	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1848
 M_GER	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2076
 M_GER	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2154
-M_GER	2027	
+M_GER	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2238
 M_MGT	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1835
 M_MGT	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2063
 M_MGT	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2141
@@ -325,11 +297,11 @@ M_MKT	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2222
 M_MTH	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1849
 M_MTH	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2077
 M_MTH	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2155
-M_MTH	2027	
+M_MTH	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2239
 M_PHY	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1844
 M_PHY	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2072
 M_PHY	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2150
-M_PHY	2027	
+M_PHY	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2234
 M_PSY	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1830
 M_PSY	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2058
 M_PSY	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2136
@@ -337,7 +309,7 @@ M_PSY	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2220
 M_SCM	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1834
 M_SCM	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2062
 M_SCM	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2140
-M_SCM	2027	
+M_SCM	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2224
 M_SE	2024	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2313
 M_SE	2025	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2313
 M_SE	2026	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2313
@@ -345,7 +317,7 @@ M_SE	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2313
 M_TC	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1828
 M_TC	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2056
 M_TC	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2134
-M_TC	2027	
+M_TC	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2218
 M_TS	2024	https://catalog.msoe.edu/preview_program.php?catoid=35&poid=1833
 M_TS	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2061
 M_TS	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2139

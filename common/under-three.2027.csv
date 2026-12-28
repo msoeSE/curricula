@@ -1,0 +1,33 @@
+# under-three
+# Every course of fewer than 3 credits: the lists of 0, 1 and 2 credits, and the courses they do not name.
+common/zero
+common/one
+common/two
+-ACS-1541
+-ARM-4964
+-BME-2641
+-BME-2643
+-BME-3011
+-CAE-2012
+-CAE-2980
+-CPE-1550
+-CSC-1000
+-HON-2010
+-HTH-1000
+-HTH-1010
+-HTH-1020
+-HTH-2000
+-IDS-4903
+-IDS-4904
+-IND-3991
+-IND-3992
+-IND-4991
+-MTH-2621
+-RSC-1010
+-RSC-1011
+-RSC-2010
+-RSC-2011
+-RSC-3010
+-RSC-3011
+-RSC-4010
+-RSC-4011

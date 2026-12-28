@@ -1,0 +1,19 @@
+# ELC-Free Free Elective
+# The 2026-27 catalog: any course of 3 credits, but one below or equivalent to a course required.
+[A-Z][A-Z][A-Z]-[1-5].*
+FR-EL1
+FR-EL2
+[A-Z][A-Z]-[2-5].*
+PL-HU
+PL-SS
+PL-PROG
+PL-MS
+-CHM-1010A
+-MTH-1030
+-MTH-1050
+-MTH-1080
+-MTH-1080A
+-MTH-1110A
+-MTH-1410
+-PHY-1110A
+common/under-three
