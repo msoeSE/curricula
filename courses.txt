@@ -1037,7 +1037,9 @@ ELC	Ethi	Demonstrate Ethical Understanding Elective	3	0	3	N			-
 ELC	EWRE	Specialty EWRE Elective	3	0	3	N			-
 ELC	FIN	Finance Elective	3	0	3	N			-
 ELC	Free	Free Elective			3	N			-
+ELC	Free4	Free Elective			4	N			-
 ELC	Grph	Graphics Elective	1	2	2	N			-
+ELC	Grph3	Graphics Elective	2	2	3	N			-
 ELC	GTY1	Chronic Health Elective for Gerontology Minor	3	0	3	N			
 ELC	GTY2	Elective for Gerontology Minor	3	0	3	N			
 ELC	HU	Humanities Elective	3	0	3	N			-
