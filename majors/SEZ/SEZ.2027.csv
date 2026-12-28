@@ -1,4 +1,4 @@
-# Curriculum,Year,Term,Prefix,Number,MustHave
+# Curriculum,Year,Term,Prefix,Number,MustHave,Substitutes
 Software Engineering AY27 CSC-1020 Start,1,1,CSC,1000,Y
 Software Engineering AY27 CSC-1020 Start,1,1,CSC,1010,Y
 Software Engineering AY27 CSC-1020 Start,1,1,CSC,1020,Y
@@ -7,7 +7,7 @@ Software Engineering AY27 CSC-1020 Start,1,1,ELC,LabS,Y
 Software Engineering AY27 CSC-1020 Start,1,2,SWE,2712,Y
 Software Engineering AY27 CSC-1020 Start,1,2,CYB,2001,Y
 Software Engineering AY27 CSC-1020 Start,1,2,MTH,1120,Y
-Software Engineering AY27 CSC-1020 Start,1,2,UXD,1001,Y
+Software Engineering AY27 CSC-1020 Start,1,2,UXD,1001,Y,CSC-1001 IF (MTH-1080 | MTH-1080A)
 Software Engineering AY27 CSC-1020 Start,1,2,COM,1001,Y
 Software Engineering AY27 CSC-1020 Start,1,2,IDS,2020,Y
 Software Engineering AY27 CSC-1020 Start,2,1,SWE,2512,Y
