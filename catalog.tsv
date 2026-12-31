@@ -106,16 +106,6 @@ CSML	2026	https://csse.msoe.us/mlms/csml/
 CSML	2027	https://csse.msoe.us/mlms/csml/
 # Changes are expected for the next line, and are not approved yet (December 2026).
 CSML	2028	
-CSY	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1680
-CSY	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2045
-CSY	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2123
-CSY	2027	
-CSY	2028	
-CSZ	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1680
-CSZ	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2045
-CSZ	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2123
-CSZ	2027	
-CSZ	2028	
 CYB	2024	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2122
 CYB	2025	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2122
 CYB	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2122
@@ -215,16 +205,6 @@ SEML	2026	https://csse.msoe.us/mlms/seml/
 SEML	2027	
 # Changes are expected for the next line, and are not approved yet (December 2026).
 SEML	2028	
-SEY	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1679
-SEY	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2044
-SEY	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2122
-SEY	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2206
-SEY	2028	
-SEZ	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1679
-SEZ	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2044
-SEZ	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2122
-SEZ	2027	https://catalog.msoe.edu/preview_program.php?catoid=44&poid=2206
-SEZ	2028	
 STRE	2024	https://catalog.msoe.edu/preview_program.php?catoid=31&poid=1682
 STRE	2025	https://catalog.msoe.edu/preview_program.php?catoid=40&poid=2047
 STRE	2026	https://catalog.msoe.edu/preview_program.php?catoid=42&poid=2125
