@@ -1,9 +1,9 @@
-# Curriculum,Year,Term,Prefix,Number
-Master's in Machine Learning Master's S2,1,1,CSC,5610
+# Curriculum,Year,Term,Prefix,Number,Substitutes
+Master's in Machine Learning Master's S2,1,1,CSC,5610,ELC-MSML IF ((CSC-2611 | CSC-2623) & (CSC-2621 | CSC-3621))
 Master's in Machine Learning Master's S2,1,2,CSC,5201
-Master's in Machine Learning Master's S2,2,1,MTH,5810
+Master's in Machine Learning Master's S2,2,1,MTH,5810,ELC-MSML IF (MTH-2810 | (MTH-2130 & MTH-2340))
 Master's in Machine Learning Master's S2,2,2,CSC,6621
-Master's in Machine Learning Master's S2,3,1,PHL,6001
-Master's in Machine Learning Master's S2,3,2,CSC,6605
+Master's in Machine Learning Master's S2,3,1,PHL,6001,ELC-MSML IF PHL-3102
+Master's in Machine Learning Master's S2,3,2,CSC,6605,CSC-6607 | CSC-6608
 Master's in Machine Learning Master's S2,4,1,ELC,MSML
-Master's in Machine Learning Master's S2,4,2,CSC,7901
+Master's in Machine Learning Master's S2,4,2,CSC,7901,ELC-MSML
